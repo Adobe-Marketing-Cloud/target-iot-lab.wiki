@@ -29,12 +29,12 @@ In this exercise, you will familiarize yourself with the example Wellness Site t
 
 
 On the site you will see a default greeting and an image delivered by Target
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson1_img2.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
 
 * Step 2: Navigate to the bottom of page and fill form to sign up. 
 Enter the username to be your lab user id. Note that we will be referencing different visitor profiles using this field in the steps agead.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson1_img3.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img3.png)
 
 ##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
 
@@ -48,15 +48,15 @@ PostMan is a useful Chrome browser plugin that can be used to exercise REST api 
 
 * Step 1: Click on the PostMan Icon on the Chrome browser toolbar, or access from Plugins
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson1_img4.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img4.png)
 
 * Step 2: View the collections
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson1_img5.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img5.png)
 
 * Step 3: Select the entry for "Get Profile", enter the value for the UserName you used earlier and click "Send"
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson1_img6.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img6.png)
 
 You should be seeing the profile that was updated by you from the wellness site.
 

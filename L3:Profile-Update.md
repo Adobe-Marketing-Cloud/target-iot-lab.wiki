@@ -9,7 +9,7 @@ You will use each of these methods to update profiles.
 
 * Step 1: Open the postman plugin and look for the "01. View profile by thirdPartyId". Edit the Parameter to match the userId you tried and view the response.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson3_img1.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img1.png)
 
 ## Exercise 2: Update the profile using Profile Update api
 
@@ -17,7 +17,7 @@ You will use each of these methods to update profiles.
 
 * Step 2: Change the value for the query parameter "profile.mood" to pass in a new value.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/lab-images/lesson3_img2.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img2.png)
 
 * Step 3: Clear cookies on browser, refresh the web page, and enter your user name and you should see the new profile value coming into the page.
 
