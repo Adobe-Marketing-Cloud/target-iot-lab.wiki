@@ -15,36 +15,43 @@ You will use each of these methods to update profiles.
 
 * Step 1: Open the postman call for "Profile Update"
 
-* Step 2: Change the value for the query parameter "profile.mood" to pass in a new value.
+* Step 2: Change the value for the query parameter "profile.activeState" to pass in a new value ( such as fitnessfreak, couchpotato or marathoner ).
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img2.png)
 
-* Step 3: Clear cookies on browser, refresh the web page, and enter your user name and you should see the new profile value coming into the page.
+* Step 3: Fetch the profile using profile fetch, and you should see the new value as well.
 
-* Step 4: Fetch the profile using profile fetch, and you should see the new value as well.
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img3.png)
+
+* Step 4: Clear cookies on browser, refresh the kiosk web page, and enter your user name, and user Id and you should see the new profile value coming into the page.
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img4.png)
 
 ## Exercise 3: Update the profile using Bulk Profile Update api
 
-* Step 1: Open a shell terminal and go to a specific folder.
+* Step 1: Open a shell terminal or console on your PC, and go to Desktop where profileupdate.txt is saved.
 
-* Step 2: Edit the file "bulk_profiles.txt", and add a new lines for new profiles as follows:
+* Step 2: Edit the file "profileupdate.txt", and change the contents as you see fit.
 
 Note: You can get a sample of this file from:
 [http://adobe-marketing-cloud.github.io/target-iot-lab/profileupdate.txt](http://adobe-marketing-cloud.github.io/target-iot-lab/profileupdate.txt)
 
 <code>
-batch=thirdPartyId, name, mood
-labuser1-id1, User1, glad
-labuser1-id2, User2, glad
-labuser1-id3, User3, grim
-labuser1-id4, Mary, angry
-labuser1-id5, Jane, grim
+batch=thirdPartyId,name,activeState
+labUserId1-1,Nipun,couchpotato
+labUserId1-2,John,marathoner
+labUserId1-3,David,fitnessfreak
+labUserId1-4,Mary,marathoner
+labUserId1-5,Jane,couchpotato
+labUserId1-6,Kristen,fitnessfreak
+labUserId1-7,Mark,couchpotato
+labUserId1-8,Ram,fitnessfreak
 </code>	
 
 * Step 3: Run the following from command line:
 
 <code>
-ninair-osx:src ninair$ curl -X POST --data-binary @profileupdate.txt https://adobeinternalsummitl.tt.omtrdc.net/m2/adobeinternalsummitl/v2/profile/batchUpdate -k
+ninair-osx:src ninair$ curl -X POST --data-binary @profileupdate.txt https://adobesummit021.tt.omtrdc.net/m2/adobesummit021/v2/profile/batchUpdate -k
 <response><success>true</success><batchStatus>http://mboxedge28.tt.omtrdc.net/m2/adobeinternalsummitl/v2/profile/batchStatus?batchId=adobeinternalsummitl-1471666876&m2Node=43</batchStatus><message>Batch submitted for processing</message></response>
 </code>
 
@@ -57,9 +64,9 @@ ninair-osx:src ninair$ curl "http://mboxedge28.tt.omtrdc.net/m2/adobeinternalsum
 
 ## Exercise 4: Verify that profile targeting does work for the various profiles that you have updated using the api
 
-* Step 1: Go to the wellness app page, 
+* Step 1: Go to the wellness kiosk page, clear the cookies.
 
-* Step 2: login using different values of userid from the batch profile upload
+* Step 2: Login using different values of userid from the batch profile upload
 
 * Step 3: Validate that you are seeing a different experience
 
