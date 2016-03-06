@@ -81,10 +81,11 @@ Next, we will fix the Target activity to return a response for our new mbox !
 
 
 Add a new location to each experience for the _wellnessHomeAutomationServer_ mbox.
-1. WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
-1. WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
-1. WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
-1. WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
+
+* WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
+* WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
+* WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
+* WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
 
@@ -125,21 +126,3 @@ You should see that we get a response for "Green" lightbulb since this correspon
 
 In this lesson we learnt how to make a server side api call to deliver mbox requests for a connected experience.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Conclusion
-
-In this lesson we learnt how the Adobe Target Server side delivery calls are used. The same call could be made from a custom application to integrate Adobe Target wherever testing is needed.
