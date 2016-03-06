@@ -21,15 +21,15 @@ We will update the "Wellness activity" to also send a specific experience for th
 
 * Step 1: Login to target and locate the activity that you created in Lesson 2.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img18.png)
 
 * Step 2: Edit the activity as follows:
 
-Add a new location to each experience for the _wellnessHomeAutomationServer_ mbox.
-# WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
-# WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
-# WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
-# WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
+Add a new location to each experience for the _wellnessMobile_ mbox.
+* WellnessActiveStateUnknown audience should be shown _WellnessMobileDefault_ offer
+* WellnessActiveStateCouchPotato should be shown _WellnessMobileCouchPotato_ offer
+* WellnessActiveStateFitnessFreak should be shown _WellnessMobileFitnessFreak_ offer
+* WellnessActiveStateMarathoner should be shown _WellnessMobileMarathoner_ offer
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
 
@@ -39,7 +39,7 @@ Add a new location to each experience for the _wellnessHomeAutomationServer_ mbo
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12.png)
 
-* Step 3: Click Next after you have added the new offers for the wellnessHomeAutomationServer mbox , for each experience
+* Step 3: Click Next after you have added the new offers for the wellnessMobile mbox , for each experience
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img13.png)
 
@@ -49,19 +49,15 @@ Add a new location to each experience for the _wellnessHomeAutomationServer_ mbo
 
 * Step 5: Click Save, without making any changes to the conversion step.
 
-* Step 6: Lets test the changes, by going back to the Java application that is still running and clicking submit
+* Step 6: Lets test the changes, by going back to the Mobile application that is still running and clicking submit
 
-You should see that we get a response for "Green" lightbulb since this corresponds to the thirdPartyId that we updated.
+You should see that we get a response for CouchPotato or Default experience depending on what is the value for activeState that is sent by the mobile.
 
-<code>
-	POST to http://adobesummit021.tt.omtrdc.net/rest/v1/mbox/labUserId1-1?client=adobesummit021 {"thirdPartyId":"labUserId1-1","mboxParameters":{"name":"labuser1"},"mbox":"wellnessHomeAutomationServer"}
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img1.png)
 
-	Response from Target: {"thirdPartyId":"labUserId1-1","edgeHost":"mboxedge28.tt.omtrdc.net","content":"virtual_light=green\nphysical_light={\"color\": \"green saturation:0.5\", \"duration\": 1}\nname=Looking great nipun! Hit the gym!","sessionId":"labUserId1-1"}
-	
-</code>
+* Step 7: Move your mouse over the form in the mobile app, you will see the activeState move from couchPotato to fitnessfreak and then to marathoner.
 
+You should see the HomeAutomationServer immediately change the experience at real time showing the corresponding colored light bulb when the experience changes.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img15.png)
-
-* Step 7: You can go and update the profile in the web kiosk application for the same labuser and Profile User id, and see that the changes come thru after a short delay
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2.png)
 
