@@ -12,7 +12,133 @@ For reference of the Server Side delivery mbox please review: [https://marketing
 
 ##Exercise 1: Setting up your Home Automation Server project
 
+Home Automation Server is a Java project which will launch a simple screen to control our smart lightbulb.
+We will be editing this project in IntelliJ, and inspecting the server side mbox call.
+
+* Step 1: Open up IntelliJ , and launch the project "tnt-auth-desktop"
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img1.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img2.png)
+
+* Step 2: Browse to the file /tnt-auth-desktop/src/com/adobe/summit2016/SessionMboxCallService.java
+
+The following logic makes the call to Targets Edge server to fetch the mbox content.
+You can see that the mbox name itself is being passed in from a different class ( Main ), and the call includes the third party id and the mbox parameters.
+
+<code>
+	String url = "http://" + host + "/rest/v1/mbox/" + thirdPartyId +
+            "?client=" + clientCode;
+    try {
+        URL urlToRequest = new URL(url);
+        HttpURLConnection urlConnection = (HttpURLConnection) urlToRequest.openConnection();
+        urlConnection.setDoOutput(true);
+        urlConnection.setRequestMethod("POST");
+        urlConnection.setRequestProperty("Content-Type", "application/json");
+        JSONObject mboxRequestJson = new JSONObject();
+        mboxRequestJson.put("mbox", mbox);
+        mboxRequestJson.put("thirdPartyId", thirdPartyId);
+        mboxRequestJson.put("mboxParameters", new JSONObject(mboxParameters));
+        DataOutputStream dStream = new DataOutputStream(urlConnection.getOutputStream());
+    ..
+</code>
+
+* Step 3: Execute the project ! You should see the following screen show up:
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img3.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img4.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img5.png)
+
+
+* Step 4: Enter the value for your lab user in the User Name field, and the corresponding thirdPartyId value in the Profile UserId field like below:
+User Name = labuser1
+Profile UserId = labUserId1-1
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img6.png)
+
+* Step 5: Click Submit, and you will see calls go out to Target and return a "default response" as shown. Click "Stop" after you have seen some responses.
+
+<code>
+	POST to http://adobesummit021.tt.omtrdc.net/rest/v1/mbox/labUserId1-1?client=adobesummit021 {"thirdPartyId":"labUserId1-1","mboxParameters":{"name":"labuser1"},"mbox":"wellnessHomeAutomationServer"}
+
+	Response from Target: {"thirdPartyId":"labUserId1-1","edgeHost":"mboxedge28.tt.omtrdc.net","content":"","sessionId":"labUserId1-1"}
+</code>
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img7.png)
+
+
+Next, we will fix the Target activity to return a response for our new mbox !
+
 ##Exercise 2: Updating the Wellness activity for the new mbox.
+
+* Step 1: Login to target and locate the activity that you created in Lesson 2.
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img8.png)
+
+* Step 2: Edit the activity as follows:
+
+
+Add a new location to each experience for the _wellnessHomeAutomationServer_ mbox.
+# WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
+# WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
+# WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
+# WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img10.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img11.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12.png)
+
+* Step 3: Click Next after you have added the new offers for the wellnessHomeAutomationServer mbox , for each experience
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img13.png)
+
+* Step 4: Click Next again on the overview of the activity, no changes are needed.
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img14.png)
+
+* Step 5: Click Save, without making any changes to the conversion step.
+
+* Step 6: Lets test the changes, by going back to the Java application that is still running and clicking submit
+
+You should see that we get a response for "Green" lightbulb since this corresponds to the thirdPartyId that we updated.
+
+<code>
+	POST to http://adobesummit021.tt.omtrdc.net/rest/v1/mbox/labUserId1-1?client=adobesummit021 {"thirdPartyId":"labUserId1-1","mboxParameters":{"name":"labuser1"},"mbox":"wellnessHomeAutomationServer"}
+
+	Response from Target: {"thirdPartyId":"labUserId1-1","edgeHost":"mboxedge28.tt.omtrdc.net","content":"virtual_light=green\nphysical_light={\"color\": \"green saturation:0.5\", \"duration\": 1}\nname=Looking great nipun! Hit the gym!","sessionId":"labUserId1-1"}
+	
+</code>
+
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img15.png)
+
+* Step 7: You can go and update the profile in the web kiosk application for the same labuser and Profile User id, and see that the changes come thru after a short delay
+
+
+##Conclusion
+
+In this lesson we learnt how to make a server side api call to deliver mbox requests for a connected experience.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Conclusion
 
