@@ -81,10 +81,10 @@ Next, we will fix the Target activity to return a response for our new mbox !
 
 
 Add a new location to each experience for the _wellnessHomeAutomationServer_ mbox.
-# WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
-# WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
-# WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
-# WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
+1. WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
+1. WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
+1. WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
+1. WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
 
