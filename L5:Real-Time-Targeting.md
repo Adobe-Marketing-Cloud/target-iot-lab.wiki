@@ -1,23 +1,12 @@
 ##Objective
 
-In this lab, we want to show how the Wellness Mobile app can be used both for delivering a personalized experience, but also influence the visitor profile using a real time signal. Note that in the real world we can also pick this signal up from any IoT device such as a FitBit.
+In this lesson, we will how a Mobile app can be used both for delivering a personalized experience and also to influence the visitor profile using a real time signal. Note that in the real world we can also pick this signal up from any IoT device such as a FitBit.
 
-Our objecting in this lesson is to review an existing mobile project, and have it run on a emulator on your lab machines. The mobile app is preconfigured to make a mbox request for "wellnessMobile" mbox. 
+Our objective in this lesson is to review an existing mobile project, and have it run on a emulator on your lab machines. The mobile app is preconfigured to make a mbox request for "wellnessMobile" mbox. 
+
 We will update the "Wellness activity" to also send a specific experience for the mobile mbox.
 
-##Exercise 1: Review and run the mobile app.
-
-* Step 1: Open Android studio
-
-* Step 2: Open the project tnt-auth-mobile
-
-* Step 3: Locate the class that makes the mbox request
-
-* Step 4: Run the emulator, see no default experience returned. ( this is because we dont have the activity updated yet)
-
-* Step 5: Enter Lab User Name, and Profile User Id to match with your tests before and hit submit.
-
-##Exercise 2: Update the Wellness Activity.
+##Exercise 1: Update the Wellness Activity.
 
 * Step 1: Login to target and locate the activity that you created in Lesson 2.
 
@@ -49,11 +38,58 @@ Add a new location to each experience for the _wellnessMobile_ mbox.
 
 * Step 5: Click Save, without making any changes to the conversion step.
 
-* Step 6: Lets test the changes, by going back to the Mobile application that is still running and clicking submit
+* Step 6: Lets test the changes by having a mobile application call this mbox!
 
-You should see that we get a response for CouchPotato or Default experience depending on what is the value for activeState that is sent by the mobile.
+
+##Exercise 2: Run Wellness Mobile application.
+
+* Step 1: Open Android studio
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img1.png)
+
+* Step 2: Open the project tnt-auth-mobile
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2.png)
+
+* Step 3: Locate the class that makes the mbox request : .../tnt-auth-mobile/app/src/main/java/summit/adobe/com/summitauthmboxapp/TNTRequestService.java
+
+````java
+  public String getContent(String mbox, Map<String, String> mboxParameters,
+                           Map<String, String> profileParameters) throws TntApiCallException {
+    String host = StringUtils.defaultString(edgeHost, clientCode + ".tt.omtrdc.net");
+    String url = "http://" + host + "/rest/v1/mbox/" + thirdPartyId +
+      "?client=" + clientCode;
+    try {
+      URL urlToRequest = new URL(url);
+      HttpURLConnection urlConnection = (HttpURLConnection) urlToRequest.openConnection();
+      urlConnection.setDoOutput(true);
+      urlConnection.setRequestMethod("POST");
+      urlConnection.setRequestProperty("Content-Type", "application/json");
+
+      JSONObject mboxRequestJson = new JSONObject();
+      mboxRequestJson.put("mbox", mbox);
+      mboxRequestJson.put("thirdPartyId", thirdPartyId);
+      mboxRequestJson.put("mboxParameters", new JSONObject(mboxParameters));
+      mboxRequestJson.put("profileParameters", new JSONObject(profileParameters));
+      DataOutputStream dStream = new DataOutputStream(urlConnection.getOutputStream());
+      dStream.writeBytes(mboxRequestJson.toString());
+      dStream.flush();
+      dStream.close();
+      activity.debug("POST to " + url + " " + mboxRequestJson.toString());
+````
+
+* Step 4: Run the emulator, you will see a default view, with a form to enter the Lab User name and profile id.
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img3.png)
+
+* Step 5: Enter Lab User Name, and Profile User Id to match with your tests before and hit submit. 
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img4.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img5.png)
+
+You will start see messages in the debug console about the request being sent to the Target server, and the response.
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img6.png)
 
 * Step 7: Move your mouse over the form in the mobile app, you will see the activeState move from couchPotato to fitnessfreak and then to marathoner.
 
