@@ -95,5 +95,5 @@ You will start see messages in the debug console about the request being sent to
 
 You should see the HomeAutomationServer immediately change the experience at real time showing the corresponding colored light bulb when the experience changes.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img7.png)
 
