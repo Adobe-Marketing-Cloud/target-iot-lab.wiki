@@ -26,21 +26,23 @@ We will be editing this project in IntelliJ, and inspecting the server side mbox
 The following logic makes the call to Targets Edge server to fetch the mbox content.
 You can see that the mbox name itself is being passed in from a different class ( Main ), and the call includes the third party id and the mbox parameters.
 
+````java
+	String url = "http://" + host + "/rest/v1/mbox/" + thirdPartyId +
+            "?client=" + clientCode;
+    try {
+        URL urlToRequest = new URL(url);
+        HttpURLConnection urlConnection = (HttpURLConnection) urlToRequest.openConnection();
+        urlConnection.setDoOutput(true);
+        urlConnection.setRequestMethod("POST");
+        urlConnection.setRequestProperty("Content-Type", "application/json");
+        JSONObject mboxRequestJson = new JSONObject();
+        mboxRequestJson.put("mbox", mbox);
+        mboxRequestJson.put("thirdPartyId", thirdPartyId);
+        mboxRequestJson.put("mboxParameters", new JSONObject(mboxParameters));
+        DataOutputStream dStream = new DataOutputStream(urlConnection.getOutputStream());
+    ..
+````
 
-`	String url = "http://" + host + "/rest/v1/mbox/" + thirdPartyId +`
-            `"?client=" + clientCode;`
-    `try {`
-        `URL urlToRequest = new URL(url);`
-        `HttpURLConnection urlConnection = (HttpURLConnection) urlToRequest.openConnection();`
-        `urlConnection.setDoOutput(true);`
-        `urlConnection.setRequestMethod("POST");`
-        `urlConnection.setRequestProperty("Content-Type", "application/json");`
-        `JSONObject mboxRequestJson = new JSONObject();`
-        `mboxRequestJson.put("mbox", mbox);`
-        `mboxRequestJson.put("thirdPartyId", thirdPartyId);`
-        `mboxRequestJson.put("mboxParameters", new JSONObject(mboxParameters));`
-        `DataOutputStream dStream = new DataOutputStream(urlConnection.getOutputStream());`
-    `..`
 
 
 * Step 3: Execute the project ! You should see the following screen show up:
