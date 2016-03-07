@@ -9,13 +9,15 @@ You will use each of these methods to update profiles.
 
 * Step 1: Open the postman plugin and look for the "01. View profile by thirdPartyId". Edit the Parameter to match the userId you tried and view the response.
 
+For example, change the profileId to be : _*labUserId1-1*_
+
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img1.png)
 
 ## Exercise 2: Update the profile using Profile Update api
 
 * Step 1: Open the postman call for "Profile Update"
 
-* Step 2: Change the value for the query parameter "profile.activeState" to pass in a new value ( such as fitnessfreak, couchpotato or marathoner ).
+* Step 2: Change the value for the query parameter "profile.activeState" to pass in a new value ( such as _*fitnessfreak*_, _*couchpotato*_ or _*marathoner*_ ).
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img2.png)
 
@@ -36,7 +38,7 @@ You will use each of these methods to update profiles.
 Note: You can get a sample of this file from:
 [http://adobe-marketing-cloud.github.io/target-iot-lab/profileupdate.txt](http://adobe-marketing-cloud.github.io/target-iot-lab/profileupdate.txt)
 
-<code>
+````
 batch=thirdPartyId,name,activeState
 labUserId1-1,Nipun,couchpotato
 labUserId1-2,John,marathoner
@@ -46,7 +48,7 @@ labUserId1-5,Jane,couchpotato
 labUserId1-6,Kristen,fitnessfreak
 labUserId1-7,Mark,couchpotato
 labUserId1-8,Ram,fitnessfreak
-</code>	
+````
 
 * Step 3: Run the following from command line:
 
