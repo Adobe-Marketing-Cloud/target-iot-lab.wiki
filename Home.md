@@ -20,10 +20,10 @@ The market for smart light bulbs is getting competitive.  We need to find a way 
 
 Research has shown the following: 
 
-1) Wellness is very important to our customers, 
-2) A high % of our light bulb customers have a mobile phone with our app installed. 
-3) Levels of light can impact someone’s mood and motivation.
-4) A personalized experience based on customers "active state" will enhance client satisfaction with Wellness products.
+1. Wellness is very important to our customers, 
+1. A high % of our light bulb customers have a mobile phone with our app installed. 
+1. Levels of light can impact someone’s mood and motivation.
+1. A personalized experience based on customers "active state" will enhance client satisfaction with Wellness products.
 
 ##What will we do?  
 
@@ -33,6 +33,6 @@ We will introduce "wellness capabilities" to a cross device experience including
 * A light bulb that changes colors based on the active state controlled by a Home Automation Server application
 * A mobile app that shows a personalized experience, while picking up real time signals to indicate activity.
   
-We will use Adobe Target to deliver personalized experience based on a visitors profile to a web page, as well as the Light bulb. We will take in accelerometer signals from the customer's mobile app and use that to change the activeState of the customer. The visitors activeState will be used to target specific experiences for each of the devices.
+We will use Adobe Target to deliver personalized experiences based on a visitors profile to a web page, as well as the Light bulb. We will take in accelerometer signals from the customer's mobile app and use that to change the _activeState_ profile attribute of the customer. The visitors _activeState_ will be used to target specific experiences for each of the devices.
 
 
