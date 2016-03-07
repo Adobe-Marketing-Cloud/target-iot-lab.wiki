@@ -4,13 +4,13 @@ In this lesson, we will how a Mobile app can be used both for delivering a perso
 
 Our objective in this lesson is to review an existing mobile project, and have it run on a emulator on your lab machines. The mobile app is preconfigured to make a mbox request for "wellnessMobile" mbox. 
 
-We will update the "Wellness activity" to also send a specific experience for the mobile mbox.
+We will update the "LabUser1 - Wellness Activity" to also send a specific experience for the mobile mbox.
 
 ##Exercise 1: Update the Wellness Activity.
 
 * Step 1: Login to target and locate the activity that you created in Lesson 2.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img18.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
 
 * Step 2: Edit the activity as follows:
 
@@ -20,13 +20,13 @@ Add a new location to each experience for the _wellnessMobile_ mbox.
 * WellnessActiveStateFitnessFreak should be shown _WellnessMobileFitnessFreak_ offer
 * WellnessActiveStateMarathoner should be shown _WellnessMobileMarathoner_ offer
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img9.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img10.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img10.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img11.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img11.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img12.png)
 
 * Step 3: Click Next after you have added the new offers for the wellnessMobile mbox , for each experience
 
