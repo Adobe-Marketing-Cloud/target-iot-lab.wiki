@@ -96,5 +96,45 @@ You will start see messages in the debug console about the request being sent to
 You should see the HomeAutomationServer immediately change the experience at real time showing the corresponding colored light bulb when the experience changes.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img7.png)
-http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png
+
+
+
+* Step 8 : Look at the mobile app project once more. Note that the mobile app also calls the "Profile update" api each time the activeState changes.
+
+````java
+  public void updateProfile(Map<String, String> profileParameters) throws TntApiCallException {
+    if (profileParameters == null || profileParameters.size() == 0) {
+      activity.debug("Not making profile update call to Target since profileParameters is empty");
+      return;
+    }
+
+    StringBuilder parametersString = new StringBuilder();
+    for (Map.Entry<String, String> parameter : profileParameters.entrySet()) {
+      parametersString.append("&").append("profile.").append(parameter.getKey()).append("=").append(parameter.getValue());
+    }
+
+    String host = StringUtils.defaultString(edgeHost, clientCode + ".tt.omtrdc.net");
+    String url = "http://" + host + "/m2/adobesummit021/profile/update?mbox3rdPartyId=" + thirdPartyId + parametersString;
+    try {
+      URL urlToRequest = new URL(url);
+      HttpURLConnection urlConnection = (HttpURLConnection) urlToRequest.openConnection();
+      urlConnection.setDoOutput(true);
+      urlConnection.setRequestMethod("GET");
+
+      activity.debug("GET to " + url);
+
+      int responseCode = urlConnection.getResponseCode();
+      if (responseCode != 200) {
+        StringWriter writer = new StringWriter();
+        IOUtils.copy(urlConnection.getErrorStream(), writer);
+        throw new TntApiCallException(responseCode + " " + writer.toString());
+      }
+
+````
+
+This call causes Target to update all *active* sessions for the same thirdpartyId. This means that even the Web Application will pick up the profile update even though it is running its own session. Try to test this out by going to the Wellness Website and hitting Ok, you would be control the expeirence shown in the web application by moving the mouse on the Mobile App !
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
+
+
 
