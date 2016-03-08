@@ -2,10 +2,10 @@
 
 In this lesson we will get a quick view into how Target APIs can be used for Fetching and Creating Audiences
 
-##Exercise 1: Adobe Target APIs: {adobe.io}
+##Exercise 1: Adobe Target API Portal
 
 * Open a new tab in the Chrome browse and go to the following url:
-[https://www.adobe.io/products/target][https://www.adobe.io/products/target]
+[Adobe Target API Portal](https://www.adobe.io/products/target)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson6_img1.png)
 
@@ -19,9 +19,7 @@ In this lesson we will get a quick view into how Target APIs can be used for Fet
 
 We need to use the API Key to fetch a valid access token to use any of the Target apis. 
 
-For the purposes of this lesson we will be using a simple IMS login to fetch the access token, but for your production usecase to get the access token, you can follow the instructions in:
-
-[https://docs.adobe.com/dev/products/target/reference/authentication.html][https://docs.adobe.com/dev/products/target/reference/authentication.html]
+For the purposes of this lesson we will be using a simple IMS login to fetch the access token, but for your production usecase to get the access token, you can follow the instructions in [api authentication](https://docs.adobe.com/dev/products/target/reference/authentication.html)
 
 
 ##Exercise 2: Fetching and Viewing audiences using PostMan
