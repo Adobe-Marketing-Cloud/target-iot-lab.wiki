@@ -26,11 +26,11 @@ We will be following these rules to set up our experience in this lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img3.png)
 
-* Step 4: Choose the wellnessImageMbox from the drop down as shown
+* Step 4: Choose the wellnessImageMbox from the drop down as shown (*KF- CHANGE 'IMAGE' TO 'FRIDGE)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img4.png)
 
-* Step 5: Change the Offer to be WellnessKioskDefault as shown
+* Step 5: Change the Offer to be WellnessKioskDefault as shown (*KF- CHANGE 'KIOSK' to 'FRIDGE')
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img5.png)
 
