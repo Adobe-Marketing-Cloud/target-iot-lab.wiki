@@ -31,12 +31,10 @@ For example, change the profileId to be : _*labUserId1-1*_
 
 ## Exercise 3: Update the profile using Bulk Profile Update api
 
-* Step 1: Open a shell terminal or console on your PC, and go to Desktop where profileupdate.txt is saved.
+* Step 1: Open Postman and go to the click on the call _"09. Profile Batch Update"_
 
-* Step 2: Edit the file "profileupdate.txt", and change the contents as you see fit.
 
-Note: You can get a sample of this file from:
-[http://adobe-marketing-cloud.github.io/target-iot-lab/profileupdate.txt](http://adobe-marketing-cloud.github.io/target-iot-lab/profileupdate.txt)
+* Step 2: Edit the request body for the call, and change the contents of each row for profileIds to match your lab user.
 
 ````
 batch=thirdPartyId,name,activeState
@@ -50,17 +48,15 @@ labUserId1-7,Mark,couchpotato
 labUserId1-8,Ram,fitnessfreak
 ````
 
-* Step 3: Run the following from command line:
+* Step 3: Click "Send" to run the command. The response will look like this:
 
-<code>
-ninair-osx:src ninair$ curl -X POST --data-binary @profileupdate.txt https://adobesummit021.tt.omtrdc.net/m2/adobesummit021/v2/profile/batchUpdate -k
-<response><success>true</success><batchStatus>http://mboxedge28.tt.omtrdc.net/m2/adobeinternalsummitl/v2/profile/batchStatus?batchId=adobeinternalsummitl-1471666876&m2Node=43</batchStatus><message>Batch submitted for processing</message></response>
-</code>
-
-<code>
-ninair-osx:src ninair$ curl "http://mboxedge28.tt.omtrdc.net/m2/adobeinternalsummitl/v2/profile/batchStatus?batchId=adobeinternalsummitl-1471666876&m2Node=43"
-<response><batchId>adobeinternalsummitl-1471666876</batchId><profile><id>labuser3</id><status>success</status></profile><profile><id>labuser1</id><status>success</status></profile><profile><id>labuser5</id><status>success</status></profile><profile><id>labuser2</id><status>success</status></profile><profile><id>labuser4</id><status>success</status></profile></response>ninair-osx:src ninair$
-</code>
+````xml
+<response>
+    <success>true</success>
+    <batchStatus>http://mboxedge28.tt.omtrdc.net/m2/adobesummit021/v2/profile/batchStatus?batchId=adobesummit021-756279005&m2Node=56</batchStatus>
+    <message>Batch submitted for processing</message>
+</response>
+````
 
 * Step 4: Fetch the profiles using profile fetch, and you should see the new values
 
