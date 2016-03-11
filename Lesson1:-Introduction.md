@@ -26,6 +26,8 @@ Password: *******
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img1.png)
 
+Adobe Target is where you will create the experiences to deliver to your various devices.
+
 *KF - at this point maybe we walk someone through a simple activity to explain: activity, offers, audience, experience, profile, location (mbox)?
 
 ##Exercise 2: Your Wellness Site - first look.
