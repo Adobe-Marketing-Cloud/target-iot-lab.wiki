@@ -29,7 +29,7 @@ Research has shown the following:
 
 We will introduce "wellness capabilities" to a cross device experience including:
 
-* Kiosk "web" application that shows an image based on user's "active state".
+* Smart Fridge application that shows an image based on user's "active state".
 * A light bulb that changes colors based on the active state controlled by a Home Automation Server application
 * A mobile app that shows a personalized experience, while picking up real time signals to indicate activity.
   
