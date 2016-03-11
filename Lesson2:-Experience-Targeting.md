@@ -58,9 +58,7 @@ We will be following these rules to set up our experience in this lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img15.png)
 
-Your final setup should look like this
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img16.png)
+Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
@@ -80,15 +78,15 @@ Your final setup should look like this
 
 * Step 12: Go to the web page, and refresh the page. You should see that no content is returned, this is because your activity requires you to pass in "labuserX" as the name mbox parameter.
 
- [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-demo/index.html)
+ [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
 
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img21.png)
 
 * Step 13: Enter your lab user name and the User id like below and click Ok.
 
-User Name = labuserX 
-Profile UserId = labuserX-1
+User Name = labuser2 
+Profile UserId = labUserId2-1
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img22.png)
 
