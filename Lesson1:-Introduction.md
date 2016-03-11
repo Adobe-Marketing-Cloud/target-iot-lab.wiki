@@ -22,7 +22,7 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 User Name: **userID**@adobe.com
 Password: *******
 
-* Step 3: Click on the "Target" link on left pane. After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to see the list of activities.
+* Step 3: Click on the "Target" link on the left pane under "Solutions". After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to get into Target.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img1.png)
 
