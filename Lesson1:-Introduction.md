@@ -32,8 +32,9 @@ Adobe Target is where you will create the experiences to deliver to your various
 
 ##Exercise 2: SmartFridge Wellness Application - first look.
 
-In this exercise, you will familiarize yourself with the SmartFridge Wellness application that we will be using throughout this lab. 
-The SmartFridge application has already been instrumented with Target code for your convenience. For this lab, we will be using a webpage to mimic the SmartFridge interface. Behind the scenes, it's implemented using our server-side API, just like the real SmartFridge would be.
+In this exercise, you will familiarize yourself with the SmartFridge Wellness application that we will be using throughout this lab. The SmartFridge application has already been instrumented with Target code for your convenience. 
+
+**Note: For this lab, we will be using a webpage to mimic the SmartFridge interface.**
 
 * Step 1: Visit the web page that you will be personalizing. You will see an empty form as shown in the image below.  [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
 
