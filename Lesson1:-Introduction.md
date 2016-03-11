@@ -19,7 +19,7 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 * _**Note** : Your adobe id, password will be provided by your instructor._
 
 * Step 2b: Login using your Adobe Id. For example:
-User Name: <USERID>@adobe.com
+User Name: _**userID**_@adobe.com
 Password: *******
 
 * Step 3: Click on the "Target" link on left pane. After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to see the list of activities.
