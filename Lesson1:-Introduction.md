@@ -18,8 +18,8 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 
 * _**Note** : Your adobe id, password will be provided by your instructor._
 
-* Step 2b: Login using your Adobe Id. For example:
-User Name: **userID**@adobe.com
+* Step 2b: Login using your Adobe Id. For example:  
+User Name: **userID**@adobe.com  
 Password: *******
 
 * Step 3: Click on the "Target" link on the left pane under "Solutions". After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to get into Target.
@@ -66,7 +66,7 @@ PostMan is a useful Chrome browser plugin that can be used to make REST api call
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img4.png)
 
-* Step 2: View the collections
+* Step 2: View the collections  
   A collection is a set of APIs that allows you to save data from one API and use it in another API in the same collection. We'll use these APIs to get authentication tokens and other information, and then use them to make updates and read information in Target.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img5.png)
