@@ -36,7 +36,7 @@ In this exercise, you will familiarize yourself with the SmartFridge Wellness ap
 
 **Note: For this lab, we will be using a webpage to mimic the SmartFridge interface.**
 
-* Step 1: Visit the web page for the SmartFridge.  [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html]
+* Step 1: Visit the web page for the SmartFridge. [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
 You will see an empty form as shown in the screenshot below. 
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
