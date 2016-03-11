@@ -36,12 +36,17 @@ In this exercise, you will familiarize yourself with the SmartFridge Wellness ap
 
 **Note: For this lab, we will be using a webpage to mimic the SmartFridge interface.**
 
-* Step 1: Visit the web page for the SmartFridge. [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
+* Step 1: Visit the SmartFridge web page. [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
 You will see an empty form as shown in the screenshot below. 
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
 
-* Step 2: In the Settings form, specify your lab user name like _labuser1_, and profile user id to be _labuserX-profile1_. Click OK.
+* Step 2: In the form on the right of the page, specify your lab username that you used to login to Target, like _labuser1_ in the field labeled "Enter Lab User Name".
+* For the "Enter Profile VisitorId" field, enter an ID to identify you as a visitor to the page. For example, enter _labuser1_visitor1_. 
+
+**Note: Write down the value that you use here, as you'll need it in future lessons.**
+
+* Click OK
 
 On the site you will see a text window that shows what is being sent in the Target request, currently you will not see a change on the site since we have not yet setup the activity, but lets change that in the next lesson.
 
