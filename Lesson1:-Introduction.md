@@ -5,8 +5,8 @@ You will do some basic operations with each tool to make sure that the rest of t
 
 Here are few things will be needed before you begin your lab:
 
-* Your Lab User Id. This will be of the format : labuserXX. The user Id will be used to prefix all your work during the lab session.
-* Your Adobe ID/ password. This will be used by you to login to the marketing cloud.
+* **Your Lab User Id**: This will be of the format : labuserXX. The user Id will be used to prefix all your work during the lab session.
+* **Your Adobe ID/ password**: This will be used by you to login to the marketing cloud.
 
 ##Exercise 1: Adobe Target – a quick intro
 
