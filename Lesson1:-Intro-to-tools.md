@@ -17,7 +17,7 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 * Step 2a: Choose "Sign in with Adobe ID" blue button from the login page. If prompted for which account to use, select "Adobe ID/Personal account" and not "Enterprise ID/Company or school account".
 
 * Step 2b: Login using your Adobe Id. For example:
-User Name: ninair+lab01@adobe.com
+User Name: <USERID>@adobe.com
 Password: *******
 
 * _**Note** : Your adobe id, password will be provided by your instructor._
@@ -39,11 +39,9 @@ The SmartFridge application has already been instrumented with Target code for y
 
 * Step 2: In the Settings form, specify your lab user name like _labuser1_, and profile user id to be _labuserX-profile1_. Click OK.
 
-On the site you will see a default greeting and an image delivered by Target
+On the site you will see a text window that shows what is being sent in the Target request, currently you will not see a change on the site since we have not yet setup the activity, but lets change that in the next lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img3.png)
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img3a.png)
 
 ##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
 
@@ -67,9 +65,21 @@ PostMan is a useful Chrome browser plugin that can be used to exercise REST api 
 
 You should be seeing the profile that was updated by you from the wellness site.
 
-##Exercise 4: Android Studio: Launch the simulator.
+##Exercise 4: IntelliJ: Launch the IDE.
+
+Open the IntelliJ community edition and open the project for "wellness-desktop"
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img7.png)
+
+##Exercise 5: Android Studio: mobile application development.
+
+Open the Android Studio and open the project for "wellness-mobile"
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img8.png)
+
+
+
+
 
 ## Conclusion
 
