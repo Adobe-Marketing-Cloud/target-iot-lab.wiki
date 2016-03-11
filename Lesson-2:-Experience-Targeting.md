@@ -2,7 +2,7 @@
 
 In this lesson, you will be setting up an experience targeted activity to personalize the SmartFridge web page.
 
-Our goal is to setup an activity that will be powering experiences for the SmartFridge web page. Our goal is to setup an activity for 4 experiences targeted to a visitors profile attribute called "activeState".
+Our goal is to setup an activity that will be powering experiences for the SmartFridge web page. We will setup an activity for 4 experiences targeted to a visitor's profile attribute called "activeState".
 
 We will be following these rules to set up our experience in this lesson.
 
