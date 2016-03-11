@@ -36,8 +36,6 @@ We will be following these rules to set up our experience in this lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img6.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img7.png)
-
 * Step 6: Click on "Add Refinements" to the location to add a mbox parameter check, to make this activity unique to your labuser id.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img8.png)
