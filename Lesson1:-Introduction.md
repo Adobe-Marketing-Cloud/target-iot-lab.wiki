@@ -16,11 +16,11 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 
 * Step 2a: Choose "Sign in with Adobe ID" blue button from the login page. If prompted for which account to use, select "Adobe ID/Personal account" and not "Enterprise ID/Company or school account".
 
+* _**Note** : Your adobe id, password will be provided by your instructor._
+
 * Step 2b: Login using your Adobe Id. For example:
 User Name: <USERID>@adobe.com
 Password: *******
-
-* _**Note** : Your adobe id, password will be provided by your instructor._
 
 * Step 3: Click on the "Target" link on left pane. After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to see the list of activities.
 
