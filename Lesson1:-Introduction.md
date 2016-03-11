@@ -48,7 +48,7 @@ You will see an empty form as shown in the screenshot below.
 
 * Click OK
 
-On the site you will see a text window that shows what is being sent in the Target request, currently you will not see a change on the site since we have not yet setup the activity, but lets change that in the next lesson.
+Right below the OK button, you will see a text window that shows what is being sent in the Target request. The Target request did not change the site since we have not yet setup the activity, but lets change that in the next lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img3.png)
 
@@ -56,7 +56,7 @@ On the site you will see a text window that shows what is being sent in the Targ
 
 In Exercise 3, you will get familiar with PostMan and Target APIs.
 
-PostMan is a useful Chrome browser plugin that can be used to exercise REST api calls. We will be using this tool throughout this lab to test out various Target APIs.
+PostMan is a useful Chrome browser plugin that can be used to make REST api calls. We will be using this tool throughout this lab to test out various Target APIs.
 
 (Note: If PostMan collection is missing please import it from https://www.getpostman.com/collections/bdd56f243c69d69e9ac8 )
 
