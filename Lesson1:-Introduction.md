@@ -73,11 +73,11 @@ PostMan is a useful Chrome browser plugin that can be used to make REST api call
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img5.png)
 
-* Step 3: Select the 1st API for "View Profile by thirdPartyId" and enter the value for the Profile Visitor ID (example: _labuser1_visitor1_) you used on the SmartFridge webpage and click "Send"
+* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labUserId1-1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: _labuser1_visitor1_) and click "Send"
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img6.png)
 
-You should be seeing the profile that was updated by you from the wellness site.
+The response should show you the profile that was created by the server call from the SmartFridge page.
 
 ##Exercise 4: IntelliJ: Launch the IDE.
 
