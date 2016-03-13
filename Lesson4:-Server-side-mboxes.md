@@ -2,6 +2,8 @@
 
 The "Server Side delivery api" can be used to integrate Adobe Target with any server side platform that can make HTTP calls. We will show you how we can easily call Target from a desktop application using this api call.
 
+To lightbulb needs an application to control it.  We have built an application that we will call the Wellness Home Automation server application.  The Wellness Home Automation server will make a call to Target, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
+
 We will be doing the following :
 
 * Setup a mbox request from the Wellness Home Automation server application.
@@ -12,8 +14,8 @@ For reference of the Server Side delivery mbox please review: [https://marketing
 
 ##Exercise 1: Setting up your Home Automation Server project
 
-Home Automation Server is a Java project which will launch a simple screen to control our smart lightbulb.
-We will be editing this project in IntelliJ, and inspecting the server side mbox call.
+The Home Automation Server is a Java project which will launch a simple screen to control our smart lightbulb.
+We will be editing this project in IntelliJ, and inspecting the server side mbox call.  IntelliJ is a Java development environment.
 
 * Step 1: Open up IntelliJ , and launch the project "tnt-auth-desktop"
 
