@@ -4,6 +4,10 @@ In this part of the lab we will demonstrate how you can use Adobe Target to cont
 
 The lightbulb cannot operate without an application to control it.  As such, we have built an application called the Wellness Home Automation server.  The Wellness Home Automation server will make an API call to Target using the Server Side Delivery API, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
 
+Here's how the setup works: 
+
+![] (https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img0a.PNG)
+
 Since we could not provide you all with an actual light-bulb, we have simulated one for you on your screen.
   
 We will be doing the following in this Lesson:
