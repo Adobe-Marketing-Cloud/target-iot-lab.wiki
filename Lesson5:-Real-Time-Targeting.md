@@ -8,25 +8,30 @@ We will update the "LabUser1 - Wellness Activity" to also send a specific experi
 
 ##Exercise 1: Update the Wellness Activity.
 
-* Step 1: Login to target and locate the activity that you created in Lesson 2.
+* Step 1: Login to target and locate the activity that you created and updated in previous lessons.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img1.png)
 
 * Step 2: Edit the activity as follows:
 
-Add a new location to each experience for the _wellnessMobile_ mbox.
-* WellnessActiveStateUnknown audience should be shown _WellnessMobileDefault_ offer
-* WellnessActiveStateCouchPotato should be shown _WellnessMobileCouchPotato_ offer
-* WellnessActiveStateFitnessFreak should be shown _WellnessMobileFitnessFreak_ offer
-* WellnessActiveStateMarathoner should be shown _WellnessMobileMarathoner_ offer
+Add a new location for the mbox "wellnessMobile"
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img9.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img10.png)
+Next, for each experience select the offer for the mobile experience as follows:
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img11.png)
+* WellnessActiveStateUnknown audience should be shown _Mobile_Default_ offer
+* WellnessCouchPotato should be shown _Mobile_CouchPotato_ offer
+* WellnessFitnessFreak should be shown _Mobile_FitnessFreak_ offer
+* WellnessMarathoner should be shown _Mobile_Marathoner_ offer
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img12.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img3.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img4.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img5.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img6.png)
 
 * Step 3: Click Next after you have added the new offers for the wellnessMobile mbox , for each experience
 
@@ -43,15 +48,15 @@ Add a new location to each experience for the _wellnessMobile_ mbox.
 
 ##Exercise 2: Run Wellness Mobile application.
 
-* Step 1: Open Android studio
+* Step 1: Open Android studio, and open the project wellness_mobile
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img1.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img7.png)
 
-* Step 2: Open the project tnt-auth-mobile
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
 
 * Step 3: Locate the class that makes the mbox request : .../tnt-auth-mobile/app/src/main/java/summit/adobe/com/summitauthmboxapp/TNTRequestService.java
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img9.png)
 
 ````java
   public String getContent(String mbox, Map<String, String> mboxParameters,
@@ -80,24 +85,24 @@ Add a new location to each experience for the _wellnessMobile_ mbox.
 
 * Step 4: Run the emulator, you will see a default view, with a form to enter the Lab User name and profile id.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img3.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img10.png)
 
 * Step 5: Enter Lab User Name, and Profile User Id to match with your tests before and hit submit. 
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img4.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img11.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img5.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img12.png)
 
 You will start see messages in the debug console about the request being sent to the Target server, and the response.
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img6.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img13.png)
 
 * Step 7: Move your mouse over the form in the mobile app, you will see the activeState move from couchPotato to fitnessfreak and then to marathoner.
 
-You should see the HomeAutomationServer immediately change the experience at real time showing the corresponding colored light bulb when the experience changes.
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img14.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img7.png)
+You should see the Wellness Desktop application immediately change the experience at real time showing the corresponding colored light bulb when the experience changes.
 
-
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img15.png)
 
 * Step 8 : Look at the mobile app project once more. Note that the mobile app also calls the "Profile update" api each time the activeState changes.
 
@@ -132,9 +137,9 @@ You should see the HomeAutomationServer immediately change the experience at rea
 
 ````
 
-This call causes Target to update all *active* sessions for the same thirdpartyId. This means that even the Web Application will pick up the profile update even though it is running its own session. Try to test this out by going to the Wellness Website and hitting Ok, you would be control the expeirence shown in the web application by moving the mouse on the Mobile App !
+This call causes Target to update all *active* sessions for the same thirdpartyId. This means that even the Web Application will pick up the profile update even though it is running its own session. Try to test this out by going to the Wellness Website and hitting Ok, you would be control the experience shown in the web application by moving the mouse on the Mobile App !
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img16.png)
 
 
 
