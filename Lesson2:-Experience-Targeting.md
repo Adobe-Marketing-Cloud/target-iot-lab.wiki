@@ -6,10 +6,10 @@ Our goal is to setup an activity that will be powering experiences for the Smart
 
 We will be following these rules to set up our experience in this lesson.
 
-* Show "WellnessDefault" offer for a visitor whose activeState is unknown
-* Show "WellnessCouchPotato" offer for a visitor with activeState = "couchpotato" 
-* Show "WellnessFitnessFreak" offer for visitor profile activeState = "fitnessfreak"
-* Show "WellnessMarathoner" offer for visitor profile activeState = "marathoner"
+* Show "Fridge_Default" offer for a visitor whose activeState is unknown
+* Show "Fridge_CouchPotato" offer for a visitor with activeState = "couchpotato" 
+* Show "Fridge_FitnessFreak" offer for visitor profile activeState = "fitnessfreak"
+* Show "Fridge_Marathoner" offer for visitor profile activeState = "marathoner"
 
 
 ##Exercise 1: Create the XT activity.
@@ -30,7 +30,7 @@ We will be following these rules to set up our experience in this lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img4.png)
 
-* Step 5: Change the Offer to be WellnessFridgeDefault as shown
+* Step 5: Change the Offer to be Fridge_Default as shown
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img5.png)
 
@@ -50,7 +50,11 @@ We will be following these rules to set up our experience in this lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img12.png)
 
-* Step 8: Add the rest of the experiences for WellnessImageCouchPotato, WellnessImageFitnessFreak and WellnessImageMarathoner, to end up with the following views
+* Step 8: Add the rest of the experiences as follows:
+
+1. WellnessCouchPotato audiences --> Fridge_CouchPotato offer
+1. WellnessFitnessFreak --> Fridge_FitnessFreak offer
+1. WellnessMarathoner --> Fridge_Marathoner offer
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img13.png)
 
@@ -62,7 +66,7 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
-* Step 9: Make sure you name your activity prefixed with LabuserX Wellness Activity before you save it !
+* Step 9: Make sure you name your activity as "_Labusername_ Wellness Activity" before you save it !
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
@@ -103,7 +107,6 @@ Profile UserId = labUserId2-1
 ##Conclusion
 
 In this lesson we learnt how to create an Experience Targeted Activity.
-
 
 
 
