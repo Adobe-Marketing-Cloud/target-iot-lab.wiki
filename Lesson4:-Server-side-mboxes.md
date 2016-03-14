@@ -20,6 +20,7 @@ We will be editing this project in IntelliJ (a Java development environment) and
 
 * Step 1: Open up IntelliJ , and launch the project "wellness-desktop"
 
+
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img1.png)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img2.png)
@@ -45,7 +46,6 @@ You can see that the mbox name itself is being passed in from a different class 
         DataOutputStream dStream = new DataOutputStream(urlConnection.getOutputStream());
     ..
 ````
-
 
 
 * Step 3: Execute the project ! You should see the following screen show up:
