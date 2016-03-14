@@ -1,21 +1,23 @@
 ##Objective
 
-The "Server Side delivery api" can be used to integrate Adobe Target with any server side platform that can make HTTP calls. We will show you how we can easily call Target from a desktop application using this api call.
+In this part of the lab we will demonstrate how you can use Adobe Target to control a physical light bulb using the **Server Side Delivery API**. The **Server Side Delivery API** can be used to integrate Adobe Target with any server side platform that can make HTTP calls. 
 
-To lightbulb needs an application to control it.  We have built an application that we will call the Wellness Home Automation server application.  The Wellness Home Automation server will make a call to Target, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
+Since we could not provide you all with an actual light-bulb, we have simulated one for you on your screen.  We will demo how the same setup can personalize the actual light bulb settings in the front of the room.
+
+To lightbulb cannot operate without an application to control it.  As such, we have built an application that we will call the Wellness Home Automation server.  The Wellness Home Automation server will make a call to Target using the **Server Side Delivery API**, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
 
 We will be doing the following :
 
 * Setup a mbox request from the Wellness Home Automation server application.
 * Update the Wellness activity that we setup in Lesson 2, to deliver a personalized experience to this new mbox.
-
+* See how this is used to personalize the experience on the light bulb
 
 For reference of the Server Side delivery mbox please review: [https://marketing.adobe.com/developer/documentation/test-target/serverside-delivery](https://marketing.adobe.com/developer/documentation/test-target/serverside-delivery)
 
 ##Exercise 1: Setting up your Home Automation Server project
 
 The Home Automation Server is a Java project which will launch a simple screen to control our smart lightbulb.
-We will be editing this project in IntelliJ, and inspecting the server side mbox call.  IntelliJ is a Java development environment.
+We will be editing this project in IntelliJ (a Java development environment) and inspecting the server side mbox call.  
 
 * Step 1: Open up IntelliJ , and launch the project "wellness-desktop"
 
@@ -132,4 +134,3 @@ You should see that we get a response for "Green" lightbulb since this correspon
 ##Conclusion
 
 In this lesson we learnt how to make a server side api call to deliver mbox requests for a connected experience.
-
