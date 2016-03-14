@@ -1,10 +1,11 @@
 ##Objective
 
-In this part of the lab we will demonstrate how you can use Adobe Target to control a physical light bulb using the **Server Side Delivery API**. The Server Side Delivery API can be used to integrate Adobe Target with any server side platform that can make HTTP calls. 
+In this part of the lab we will demonstrate how you can use Adobe Target to control a physical light bulb using the Server Side Delivery API. The Server Side Delivery API can be used to integrate Adobe Target with any server side platform that can make HTTP calls. 
 
-The lightbulb cannot operate without an application to control it.  As such, we have built an application that we will call the Wellness Home Automation server.  The Wellness Home Automation server will make an API call to Target using the **Server Side Delivery API**, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
+The lightbulb cannot operate without an application to control it.  As such, we have built an application called the Wellness Home Automation server.  The Wellness Home Automation server will make an API call to Target using the Server Side Delivery API, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
 
-Since we could not provide you all with an actual light-bulb, we have simulated one for you on your screen.  
+Since we could not provide you all with an actual light-bulb, we have simulated one for you on your screen.
+  
 We will be doing the following in this Lesson:
 
 * Setup a mbox request from the Wellness Home Automation server application.
@@ -18,17 +19,35 @@ For reference of the Server Side delivery mbox please review: [https://marketing
 The Home Automation Server is a Java project which will launch a simple screen to control our smart lightbulb.
 We will be editing this project in IntelliJ (a Java development environment) and inspecting the server side mbox call.  
 
-* Step 1: Open up IntelliJ , and launch the project "wellness-desktop"
+First, let's launch the project and the smart light-bulb screen.
 
+* Step 1: Open up IntelliJ , and launch the project "wellness-desktop" as highlighted below.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img1.png)
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img1a.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img2.png)
+* Step 2: Click on "build.gradle" so that it's highlighted
 
-* Step 2: Browse to the file ../target-iot-lab/wellness-desktop/src/com/adobe/summit2016/SessionMboxCallService.java
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img2a.png)
 
-The following logic makes the call to Targets Edge server to fetch the mbox content.
-You can see that the mbox name itself is being passed in from a different class ( Main ), and the call includes the third party id and the mbox parameters.
+* Step 3: Click the green arrow to run this application.  It is highlighted with a red box in the screenshot below.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img3a.png)
+
+You should now see the light-bulb show up on your screen! It should look as follows:
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img4a.PNG)
+
+Next, let's dig in to understand how the Home Automation Server calls the Target Edge server to fetch the mbox content.  In this case, the mbox content will be the color of the light for a given user.  
+
+* Step 4: Browse to the file ../target-iot-lab/wellness-desktop/src/com/adobe/summit2016/SessionMboxCallService.java
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img5a.PNG)
+
+* Step 5: Scroll down to see the following logic. This logic makes the call to Targets Edge server to fetch the mbox content.  Recall that the mbox will be used to identify the light bulb and Home Automation Server as a "location" that is part of a Target Activity.  You can see that the mbox name itself is being passed in from a different class ( Main ), and the call includes the third party id and the mbox parameters.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img6a.PNG)
+
+Here is another look at the code:
 
 ````java
 	String url = "http://" + host + "/rest/v1/mbox/" + thirdPartyId +
@@ -47,23 +66,15 @@ You can see that the mbox name itself is being passed in from a different class 
     ..
 ````
 
+Now, let's go back to the light bulb and test it out.
 
-* Step 3: Execute the project ! You should see the following screen show up:
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img3.png)
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img4.png)
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img5.png)
-
-
-* Step 4: Enter the value for your lab user in the User Name field, and the corresponding thirdPartyId value in the Profile UserId field like below:
+* Step 6: Enter the value for your lab user in the User Name field, and the corresponding thirdPartyId value in the Profile UserId field like below:
 User Name = labuser1
 Profile UserId = labUserId1-1
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img6.png)
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img8a.png)
 
-* Step 5: Click Submit, and you will see calls go out to Target and return a "default response" as shown. Click "Stop" after you have seen some responses.
+* Step 7: Click Submit, and you will see calls go out to Target and return a "default response" as shown. You have not yet created a Target activity using the mbox, "wellnessHomeAutomationServer", so there is no personalized content that comes back for the user. Click "Stop" after you have seen some responses.
 
 <code>
 	POST to http://adobesummit021.tt.omtrdc.net/rest/v1/mbox/labUserId1-1?client=adobesummit021 {"thirdPartyId":"labUserId1-1","mboxParameters":{"name":"labuser1"},"mbox":"wellnessHomeAutomationServer"}
