@@ -17,13 +17,13 @@ For reference of the Server Side delivery mbox please review: [https://marketing
 The Home Automation Server is a Java project which will launch a simple screen to control our smart lightbulb.
 We will be editing this project in IntelliJ, and inspecting the server side mbox call.  IntelliJ is a Java development environment.
 
-* Step 1: Open up IntelliJ , and launch the project "tnt-auth-desktop"
+* Step 1: Open up IntelliJ , and launch the project "wellness-desktop"
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img1.png)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img2.png)
 
-* Step 2: Browse to the file /tnt-auth-desktop/src/com/adobe/summit2016/SessionMboxCallService.java
+* Step 2: Browse to the file ../target-iot-lab/wellness-desktop/src/com/adobe/summit2016/SessionMboxCallService.java
 
 The following logic makes the call to Targets Edge server to fetch the mbox content.
 You can see that the mbox name itself is being passed in from a different class ( Main ), and the call includes the third party id and the mbox parameters.
@@ -81,23 +81,26 @@ Next, we will fix the Target activity to return a response for our new mbox !
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img8.png)
 
-* Step 2: Edit the activity as follows:
+* Step 2: We will be editing the activity as follows:
 
+* WellnessActiveStateUnknown audience should be shown _LightBulb_Default_ offer
+* WellnessActiveStateCouchPotato should be shown _LightBulb_CouchPotato_ offer
+* WellnessActiveStateFitnessFreak should be shown _LightBulb_FitnessFreak_ offer
+* WellnessActiveStateMarathoner should be shown _LightBulb_Marathoner_ offer
 
-Add a new location to each experience for the _wellnessHomeAutomationServer_ mbox.
-
-* WellnessActiveStateUnknown audience should be shown _WellnessHomeAutoDefault_ offer
-* WellnessActiveStateCouchPotato should be shown _WellnessHomeAutoCouchPotato_ offer
-* WellnessActiveStateFitnessFreak should be shown _WellnessHomeAutoFitnessFreak_ offer
-* WellnessActiveStateMarathoner should be shown _WellnessHomeAutoMarathoner_ offer
+First click "Add Location" in the activity created in previous lesson, and choose _wellnessHomeAutomationServer_ mbox
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
+
+Now for each experience, choose the right "LighBulb" offer - as follows.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img10.png)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img11.png)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12.png)
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12a.png)
 
 * Step 3: Click Next after you have added the new offers for the wellnessHomeAutomationServer mbox , for each experience
 
