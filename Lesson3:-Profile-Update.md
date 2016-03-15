@@ -11,7 +11,7 @@ You will use each of the API-based methods to update profiles.
 
 * Open the postman plugin and look for the "01. View profile by thirdPartyId". Edit the visitorID Parameter to match the visitorId you tried on the Smartfridge app and view the response.
 
-For example, change the profileId from labUserId1-1 to be : _*labUserId1-visitor1*_
+For example, change the profileId from labUserId1-1 to be : **labUserId1-visitor1**
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img1.png)
 
