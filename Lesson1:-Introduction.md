@@ -45,8 +45,6 @@ You will see an empty form as shown in the screenshot below.
 * Step 2: In the form on the right of the page, specify your lab username that you used to login to Target, like **labuserid01** in the field labeled "Enter Lab User Name".
 * For the "Enter Profile VisitorId" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01_visitor1**. 
 
-**Note: Write down the value that you use here, as you'll need it in future lessons.**
-
 * Click OK
 
 Right below the OK button, you will see a text window that shows what is being sent in the Target request. The Target request did not change the site since we have not yet setup the activity, but lets change that in the next lesson.
