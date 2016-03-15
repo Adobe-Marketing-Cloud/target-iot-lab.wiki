@@ -6,7 +6,7 @@ Our goal is to setup an activity that will be powering experiences for the Smart
 
 We will be following these rules to set up our experience in this lesson.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/activestate-offers.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/activestate-offers.jpg)
 
 * Show "Fridge_Default" offer for a visitor whose activeState is unknown
 * Show "Fridge_CouchPotato" offer for a visitor with activeState = "couchpotato" 
