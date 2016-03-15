@@ -2,7 +2,7 @@
 
 In this part of the lab we will demonstrate how you can use Adobe Target to control a physical light bulb using the Server Side Delivery API. The Server Side Delivery API can be used to integrate Adobe Target with any server side platform that can make HTTP calls. 
 
-The lightbulb cannot operate without an application to control it.  As such, we have built an application called the Wellness Home Automation server.  The Wellness Home Automation server will make an API call to Target using the Server Side Delivery API, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
+The lightbulb cannot operate without an application to control it.  As such, we have built an desktop application called the Wellness Home Automation server.  The Wellness Home Automation server will make an API call to Target using the Server Side Delivery API, determine the right experience to show, and then adjust the setting on the lightbulb accordingly.
 
 Here's how the setup works: 
 
