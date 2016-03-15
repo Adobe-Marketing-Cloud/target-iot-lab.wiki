@@ -44,7 +44,7 @@ The Fridge_Default was a HTML offer that was previously created. You can see the
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img6.png)
 
-* Step 6: Click on "Add Refinements" to the location to add a mbox parameter check, to make this activity unique to your labuser id.
+* Step 6: Click on "Add Refinements" to the location to add a mbox parameter check, to make this activity unique to your labuser id. Under "Add Rule" select "mbox parameter".
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img8.png)
 
