@@ -36,7 +36,7 @@ For example, change the profileId from labUserId1-1 to be : **labuseridXX-visito
 
 ## BONUS Exercise 3: Update the profile using Bulk Profile Update API
 
-* **Note: this is an optional exercise: only work on this one once the others are complete in this lesson!**
+**Note: this is an optional exercise: only work on this one once the others are complete in this lesson!**
 
 * Step 1: Open Postman and go to the click on the call _"09. Profile Batch Update"_
 
