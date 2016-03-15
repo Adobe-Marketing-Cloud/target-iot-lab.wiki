@@ -1,19 +1,21 @@
 ## Objective
 
 In this lesson you will learn how to use various ways to update profiles within Target. 
-The Target profiles can be updated using mbox requests, profile update apis, or Bulk profile update APIs.
+The Target profiles can be updated using mbox requests, profile update APIs, Bulk profile update APIs, or via the Marketing Cloud Customer Attributes capability.
 
-You will use each of these methods to update profiles.
+You will use each of the API-based methods to update profiles.
 
-## Exercise 1: View the profiles using the fetch api
+## Exercise 1: View the profiles using the fetch API
 
-* Step 1: Open the postman plugin and look for the "01. View profile by thirdPartyId". Edit the Parameter to match the userId you tried and view the response.
+* This is the same step as exercise 3 in Lesson 1, so you can skip to exercise 2 if you've already done this.
 
-For example, change the profileId to be : _*labUserId1-1*_
+* Open the postman plugin and look for the "01. View profile by thirdPartyId". Edit the visitorID Parameter to match the visitorId you tried on the Smartfridge app and view the response.
+
+For example, change the profileId from labUserId1-1 to be : _*labUserId1-visitor1*_
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img1.png)
 
-## Exercise 2: Update the profile using Profile Update api
+## Exercise 2: Update the profile using Profile Update API
 
 * Step 1: Open the postman call for "Profile Update"
 
@@ -29,7 +31,7 @@ For example, change the profileId to be : _*labUserId1-1*_
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img4.png)
 
-## Exercise 3: Update the profile using Bulk Profile Update api
+## Exercise 3: Update the profile using Bulk Profile Update API
 
 * Step 1: Open Postman and go to the click on the call _"09. Profile Batch Update"_
 
@@ -60,7 +62,7 @@ labUserId1-8,Ram,fitnessfreak
 
 * Step 4: Fetch the profiles using profile fetch, and you should see the new values
 
-## Exercise 4: Verify that profile targeting does work for the various profiles that you have updated using the api
+## Exercise 4: Verify that profile targeting does work for the various profiles that you have updated using the API
 
 * Step 1: Go to the wellness kiosk page, clear the cookies.
 
