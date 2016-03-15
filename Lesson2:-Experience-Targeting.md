@@ -90,7 +90,8 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img20.png)
 
-* Step 12: Go to the web page, and refresh the page. You should see that no content is returned, this is because your activity requires you to pass in "labuserX" as the name mbox parameter.
+* Step 12: Go to the Smart Fridge web app in your browser, and refresh the page to clear out any previously entered lab user name. 
+You should see that no content is returned, this is because your activity requires you to pass in "labuserX" as the name mbox parameter.
 
  [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
 
@@ -99,8 +100,8 @@ Click Next, Your final setup should look like this
 
 * Step 13: Enter your lab user name and the User id like below and click Ok.
 
-User Name = labuser2 
-Profile UserId = labUserId2-1
+User Name = labuserid02 
+Profile UserId = labuserid02-visitor1
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img22.png)
 
