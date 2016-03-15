@@ -28,13 +28,19 @@ We will be following these rules to set up our experience in this lesson.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img3.png)
 
-* Step 4: Choose the wellnessFridgeMbox from the drop down as shown
+* Step 4: Choose the wellnessFridgeMbox from the drop down as shown for LOCATION 1.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img4.png)
 
-* Step 5: Change the Offer to be Fridge_Default as shown
+* Step 5: Change the Default Content by clicking the triangle to the right and select Change Offer.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img5.png)
+
+Select the Fridge_Default offer which will be the new default offer.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson2_selectoffer.jpg)
+
+The Fridge_Default was a HTML offer that was previously created. You can see the contents of the HTML offer below.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img6.png)
 
