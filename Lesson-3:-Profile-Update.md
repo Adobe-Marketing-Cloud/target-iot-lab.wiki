@@ -7,9 +7,12 @@ You will use each of the API-based methods to update profiles.
 
 ## Exercise 1: View the profiles using the fetch API
 
-* This is the same step as exercise 3 in Lesson 1, so you can skip to exercise 2 if you've already done this.
+* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labUserId1-1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: **LabUserId1_visitor1**) and click "Send"
 
-* Open the postman plugin and look for the "01. View profile by thirdPartyId". Edit the visitorID Parameter to match the visitorId you tried on the Smartfridge app and view the response.
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img6.png)
+
+The response should show you the profile that was created by the server call from the SmartFridge page.
+
 
 For example, change the profileId from labUserId1-1 to be : **labUserId1-visitor1**
 
