@@ -72,11 +72,11 @@ You should see that our app now appears in the mobile emulator. This may take a 
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson5_img13a.png)
 
-* Step 4: If you'd like, you can take a look back in Android studio to see the mbox request. To to this, locate the class that makes the mbox request by going here: .../tnt-auth-mobile/app/src/main/java/summit/adobe/com/summitauthmboxapp/TNTRequestService.java
+* Step 4: We have setup the app to make an mbox call back to Target. If you'd like, you can take a look back in Android studio to see the mbox request. To to this, locate the class that makes the mbox request by going here: .../tnt-auth-mobile/app/src/main/java/summit/adobe/com/summitauthmboxapp/TNTRequestService.java
 
-Otherwise, we have pasted the request below.
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson5_img14a.PNG)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img9.png)
+Otherwise, we have pasted the request here for you to see.
 
 ````java
   public String getContent(String mbox, Map<String, String> mboxParameters,
@@ -103,7 +103,7 @@ Otherwise, we have pasted the request below.
       activity.debug("POST to " + url + " " + mboxRequestJson.toString());
 ````
 
-* Step 4: Run the emulator, you will see a default view, with a form to enter the Lab User name and profile id.
+* Step 4: Now, go back to your emulator. You will see a default view, with a form to enter the Lab User name and profile id.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img10.png)
 
