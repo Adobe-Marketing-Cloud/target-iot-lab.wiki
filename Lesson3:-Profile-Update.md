@@ -7,14 +7,14 @@ You will use each of the API-based methods to update profiles.
 
 ## Exercise 1: View the profiles using the fetch API
 
-* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labUserId1-1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: **LabUserId1_visitor1**) and click "Send"
+* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: **labuserid01-visitor1**) and click "Send"
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img6.png)
 
 The response should show you the profile that was created by the server call from the SmartFridge page.
 
 
-For example, change the profileId from labUserId1-1 to be : **labUserId1-visitor1**
+For example, change the profileId from labUserId1-1 to be : **labuseridXX-visitor1**
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img1.png)
 
@@ -43,14 +43,14 @@ For example, change the profileId from labUserId1-1 to be : **labUserId1-visitor
 
 ````
 batch=thirdPartyId,name,activeState
-labUserId1-1,Nipun,couchpotato
-labUserId1-2,John,marathoner
-labUserId1-3,David,fitnessfreak
-labUserId1-4,Mary,marathoner
-labUserId1-5,Jane,couchpotato
-labUserId1-6,Kristen,fitnessfreak
-labUserId1-7,Mark,couchpotato
-labUserId1-8,Ram,fitnessfreak
+labuserid02-visitor1,Sid,couchpotato
+labuserid02-visitor2,Akhil,marathoner
+labuserid02-visitor3,Anshul,fitnessfreak
+labuserid02-visitor4,Sachin,marathoner
+labuserid02-visitor5,Jane,couchpotato
+labuserid02-visitor6,Kristen,fitnessfreak
+labuserid02-visitor7,Mark,couchpotato
+labuserid02-visitor8,Ram,fitnessfreak
 ````
 
 * Step 3: Click "Send" to run the command. The response will look like this:
