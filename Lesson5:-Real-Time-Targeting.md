@@ -103,24 +103,23 @@ Otherwise, we have pasted the request here for you to see.
       activity.debug("POST to " + url + " " + mboxRequestJson.toString());
 ````
 
-* Step 4: Now, go back to your emulator. You will see a default view, with a form to enter the Lab User name and profile id.
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img10.png)
-
-* Step 5: Enter Lab User Name, and Profile User Id to match with your tests before and hit submit. 
+* Step 5: Now, go back to your emulator. You will see a default view, with a form to enter the Lab User name and profile id.  Enter Lab User Name, and Profile User Id to match with your tests before and hit submit. 
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img11.png)
 
+You will start see messages in the debug console about the request being sent to the Target server, and the response.
+
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img12.png)
 
-You will start see messages in the debug console about the request being sent to the Target server, and the response.
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img13.png)
 
-* Step 7: Move your mouse over the form in the mobile app, you will see the activeState move from couchPotato to fitnessfreak and then to marathoner.
+* Step 7: We have setup this app's experience (in this case, image) change in real-time in response to motion.  When you move your mouse over the app, the active state of that user changes, gets updated in Target, and a new experience is shown. You could similarly connect up your Fitbit and have an experience get updated in real time based on Fitbit data.  
+
+Move your mouse over the form in the mobile app and test this out. You will see the activeState move from couchPotato to fitnessfreak and then to marathoner in the debug window.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img14.png)
 
-You should see the Wellness Desktop application immediately change the experience at real time showing the corresponding colored light bulb when the experience changes.
+* Step 8: Now, what if you wanted to impact the experience on another channel based on the "motion" in the mobile app?  Try it out. Open up your light bulb application and you will see the light bulb experience also change in real time.  
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img15.png)
 
