@@ -108,7 +108,7 @@ Profile UserId = labuserid02-visitor1
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img23.png)
 
 
-* Step 14: Now try updating your profile to various radio button options and see the profile targeting in action.
+* Step 14: In the SmartFridge Kiosk page, access the "Update Active State" menu to change the activeState and see the experience targeting in action.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img24.png)
 
