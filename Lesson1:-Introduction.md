@@ -5,7 +5,7 @@ You will do some basic operations with each tool to make sure that the rest of t
 
 Here are few things will be needed before you begin your lab:
 
-* **Your Lab User Id**. This will be of the format : labuserXX. The user Id will be used to prefix all your work during the lab session.
+* **Your Lab User Id**. This will be of the format : LabUserIdXX. The user Id will be used to prefix all your work during the lab session.
 * **Your Adobe ID/ password**. This will be used by you to login to the marketing cloud.
 
 ##Exercise 1: Adobe Target – a quick intro
@@ -41,8 +41,8 @@ You will see an empty form as shown in the screenshot below.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
 
-* Step 2: In the form on the right of the page, specify your lab username that you used to login to Target, like **labuser1** in the field labeled "Enter Lab User Name".
-* For the "Enter Profile VisitorId" field, enter an ID to identify you as a visitor to the page. For example, enter **labuser1_visitor1**. 
+* Step 2: In the form on the right of the page, specify your lab username that you used to login to Target, like **labUserId1** in the field labeled "Enter Lab User Name".
+* For the "Enter Profile VisitorId" field, enter an ID to identify you as a visitor to the page. Use your labUserId combined with a visitor ID. For example, enter **labUserId1_visitor1**. 
 
 **Note: Write down the value that you use here, as you'll need it in future lessons.**
 
@@ -73,7 +73,7 @@ PostMan is a useful Chrome browser plugin that can be used to make REST api call
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img5.png)
 
-* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labUserId1-1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: **labuser1_visitor1**) and click "Send"
+* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labUserId1-1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: **LabUserId1_visitor1**) and click "Send"
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img6.png)
 
