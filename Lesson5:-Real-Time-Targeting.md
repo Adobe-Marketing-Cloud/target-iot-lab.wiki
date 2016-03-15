@@ -48,13 +48,33 @@ Next, for each experience select the offer for the mobile experience as follows:
 
 ##Exercise 2: Run Wellness Mobile application.
 
-* Step 1: Open Android studio, and open the project wellness_mobile
+* Step 1: You should already have Android studio and the wellness_mobile project open.  If not, launch it.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img7.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img8.png)
+* Step 2: Click on the green arrow and then hit OK when the device window pops up.  
 
-* Step 3: Locate the class that makes the mbox request : .../tnt-auth-mobile/app/src/main/java/summit/adobe/com/summitauthmboxapp/TNTRequestService.java
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson5_img8a.PNG)
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson5_img9a.PNG)
+
+You should see that the mobile emulator has popped up.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson5_img10a.png)
+
+* Step 3: Click again on the green arrow and then hit OK when the device window pops up.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson5_img8a.PNG)
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson5_img9a.PNG)
+
+You should see that our app now appears in the mobile emulator. This may take a few seconds. If it is not working, try hitting the green run button again.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson5_img13a.png)
+
+* Step 4: If you'd like, you can take a look back in Android studio to see the mbox request. To to this, locate the class that makes the mbox request by going here: .../tnt-auth-mobile/app/src/main/java/summit/adobe/com/summitauthmboxapp/TNTRequestService.java
+
+Otherwise, we have pasted the request below.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img9.png)
 
@@ -140,6 +160,5 @@ You should see the Wellness Desktop application immediately change the experienc
 This call causes Target to update all *active* sessions for the same thirdpartyId. This means that even the Web Application will pick up the profile update even though it is running its own session. Try to test this out by going to the Wellness Website and hitting Ok, you would be control the experience shown in the web application by moving the mouse on the Mobile App !
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img16.png)
-
 
 
