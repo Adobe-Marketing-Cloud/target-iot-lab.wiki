@@ -76,17 +76,17 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
-* Step 9: Make sure you name your activity as "_Labusername_ Wellness Activity" before you save it !
+* Step 9: Make sure you name your activity as "_Labusername_ - Wellness Activity" before you save it !
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img18.png)
 
-* Step 10: Click Next, and choose _Conversion_ as the primary goal, and action as _"Viewed an mbox"_ and _"** display mboxes **"_
+* Step 10: Click Next, and choose _Conversion_ as the primary goal, and action as _"Viewed an mbox"_ and _"** display mboxes **"_. Remember to "Save" your activity.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img19.png)
 
-* Step 11: Click Activate
+* Step 11: You have now created an activity but it is currently inactive. Go back into your activity and click the "Activate" button to make it active.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img20.png)
 
