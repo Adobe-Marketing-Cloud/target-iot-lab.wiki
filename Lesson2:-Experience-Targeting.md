@@ -90,29 +90,18 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img20.png)
 
-* Step 12: Go back to the SmartFridge Display that you have already opened in your browser. Refresh the page to clear out any previously entered lab user name. 
-You should see that no content is returned, this is because your activity requires you to pass in "labuserX" as the name mbox parameter.
-
- [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
-
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img21.png)
-
-* Step 13: Enter your lab user name and the User id like below and click Ok.
-
-User Name = labuserid02 
-Profile UserId = labuserid02-visitor1
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img22.png)
+* Step 12: Go back to the SmartFridge Display that you have already opened in your browser. Keep the same Lab ID and Profile ID and hit OK again.  You should now see the "Fridge_Default" offer that you attached to the "WellnessActiveStateUnknown" audience as part of the Experience Targeting Activity.  This is because that Profile ID has no active state assigned to it.  Congrats you set things up correctly
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img23.png)
 
 
-* Step 14: In the SmartFridge Kiosk page, access the "Update Active State" menu to change the activeState and see the experience targeting in action.
+* Step 14: Now, let's assign an active state to this Profile ID.  In the SmartFridge Display, access the "Update Active State" menu to change the Active State to Couch Potato, then click OK.  You should now see the "Fridge_CouchPotato" offer that you associated with the "WellnessCouchPotato" Audience pop up.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img24.png)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img25.png)
+* Step 15: You can try out the other active states and see the content change.  To keep consistency amongst everyone, please leave the latest active state as Marathoner.
+
+ADD IMAGE HERE
 
 
 ##Conclusion
