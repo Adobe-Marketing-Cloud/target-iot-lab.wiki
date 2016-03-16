@@ -3,11 +3,18 @@
 This lesson will get you familiar with the tools that will be used during the session. 
 You will do some basic operations with each tool to make sure that the rest of the lessons can be completed without issues.
 
-Here are few things will be needed before you begin your lab:
+First, let's review your login info.  This should be listed on the paper sheet that is at your station.
 
-**KR** add this part to PPT deck**
-* **Your Lab User Id**. This will be of the format : labuseridXX. The user Id will be used to prefix all your work during the lab session.
-* **Your Adobe ID/ password**. This will be used by you to login to the marketing cloud.
+To login to the Marketing Cloud, you will use the following information:
+* **Your Marketing Cloud Login**. This will be of the format : summit2016+L321-01@adobetest.com. The number after the dash (e.g. -01) will be different for each user.  
+* **Your Marketing Cloud Password**. This will be the same for everyone, Adobe#2016
+
+This information is ONLY used to login to the Marketing Cloud.  You will not need the Marketing Cloud Login or Marketing Cloud Password during the actual lab.
+
+Next, let's look at the info you will use throughout the lab.  This is also listed on the paper sheet that is at your station;
+
+* **Your Lab ID**.  This will be in the format : labuser01, labuser02, etc.  This ID identifies YOU as a participant in the lab.  It will be used to differentiate the Target activities that you create from the other participants.
+* **The Profile ID**.  This will be in the format: labuser01-profile1.  This ID will simulate what the experience would be like for a visitor (aka customer) to your experiences. You will be updating the profile information for this Visitor ID throughout the lab and seeing the changes.
 
 ##Exercise 1: Adobe Target – a quick intro
 
@@ -15,21 +22,17 @@ In this exercise, you will familiarize yourself with Adobe Target's UI. You will
 
 * Step 1: Browse to url for Adobe Marketing Cloud: https://adobesummit021.marketing.adobe.com/content/mac/adobesummit021/target/activities.html
 
-* Step 2a: Choose "Sign in with Adobe ID" blue button from the login page. If prompted for which account to use, select "Adobe ID/Personal account" and not "Enterprise ID/Company or school account".
+* Step 2: Choose "Sign in with Adobe ID" blue button from the login page. If prompted for which account to use, select "Adobe ID/Personal account" and not "Enterprise ID/Company or school account".=
 
-* _**Note** : Your adobe id, password will be provided by your instructor._
+* Step 3: Login using your Adobe Id. For example:  
+Marketing Cloud Login: summit2016+L321-01@adobe.com  
+Password: Adobe#2016
 
-* Step 2b: Login using your Adobe Id. For example:  
-User Name: **userID**@adobe.com  
-Password: *******
-
-* Step 3: Click on the "Target" link on the left pane under "Solutions". After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to get into Target.
+* Step 4: Click on the "Target" link on the left pane under "Solutions". After clicking the "Target" link you will see a "Target" card in the main pane. Please click the "Target" card to get into Target.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img1.png)
 
 Adobe Target is where you will create the experiences to deliver to your various devices.
-
-*KF - at this point maybe we walk someone through a simple activity to explain: activity, offers, audience, experience, profile, location (mbox)?
 
 ##Exercise 2: SmartFridge Wellness Application - first look.
 
@@ -42,8 +45,8 @@ You will see an empty form as shown in the screenshot below.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
 
-* Step 2: In the form on the right of the page, specify your lab username that you used to login to Target, like **labuserid01** in the field labeled "Enter Lab User Name".
-* For the "Enter Profile VisitorId" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01_visitor1**. 
+* Step 2: In the form on the right of the page, specify your Lab ID that you used to login to Target, like **labuserid01** in the field labeled "Enter Lab User Name".
+* For the "Enter Profile ID" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01_profile1**. 
 
 * Click OK
 
