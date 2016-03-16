@@ -60,19 +60,20 @@ In Exercise 3, you will get familiar with PostMan and Target APIs.
 
 PostMan is a useful Chrome browser plugin that can be used to make REST api calls. We will be using this tool throughout this lab to test out various Target APIs.
 
-*KR Add a screenshot of the PostMan icon in Windows Chrome Browser
+* Step 1: Click on the Apps icon in the Chrome Browser.  Then select the Postman Icon.
 
-(Note: If PostMan collection is missing please import it from https://www.getpostman.com/collections/bdd56f243c69d69e9ac8 )
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson1_postmanicon.PNG)
 
-* Step 1: Click on the PostMan Icon on the Chrome browser toolbar, or access from Plugins
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img4.png)
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson1_postmanicon2.PNG)
 
 * Step 2: View the collections  
   A collection is a set of APIs that allows you to save data from one API and use it in another API in the same collection. We'll use these APIs to get authentication tokens and other information, and then use them to make updates and read information in Target.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img5.png)
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson1_collections.PNG)
 
+(Note: If PostMan collection is missing please click on 'Import' and select 'Import from Link' per the screenshot below.  Next, paste in the following link: https://www.getpostman.com/collections/bdd56f243c69d69e9ac8 )
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson1_postmanimport.PNG)
 
 ##Exercise 4: IntelliJ: Launch the IDE.
 
