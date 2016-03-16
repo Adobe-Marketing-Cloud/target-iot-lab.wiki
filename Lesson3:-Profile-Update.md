@@ -5,32 +5,33 @@ In this lesson you will learn how to update Profile ID information via API.
 
 You will use each of the API-based methods to update profiles.
 
-## Exercise 1: View the profiles using our Profile Fetch API (listed as "View profile by thirdPartyID" in the Postman collection)
+## Exercise 1: View the profiles using our Profile Fetch API 
 
 In this exercise, you will use the API to pass a Profile ID (labuserXX-visitor1) to Target. You will receive a response containing the activity state associated with that Profile ID.  
 
 In our last lesson we set the activity state for labuserXX-visitor1 to "marathoner" using the SmartFridge Display.  
 
-* Step 1: Select the 1st API for "View Profile by thirdPartyId" and change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge Display for the Profile ID (example: **labuserid01-visitor1**). Click "Send".
+* Step 1: Select the 1st API in the collection: "01. View Profile by thirdPartyId". Change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge Display for the Profile ID (example: **labuserid01-visitor1**). Click "Send".
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_updatelabuserid.PNG)
 
 The response should reflect the activity state that you set for the user in the SmartFridge Display, "marathoner". 
 
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_marathoner.PNG)
 
-For example, change the profileId from labUserId1-1 to be : **labuseridXX-visitor1**
-
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img1.png)
+Note that there is a delay of several minutes between when you update the activity state in the SmartFridge Display and when it gets updated in the system.  If you change the activity state and then use the Profile Fetch API to check it, the update will take several minutes to reflect.  If you update the activity state via API, it will update immediately in the system.
 
 ## Exercise 2: Update the profile using Profile Update API
 
-* Step 1: Open the postman call for "Profile Update"
+Next, let's update the profile for that Profile ID with a new activity state using the API.
 
-* Step 2: Change the value for the query parameter "profile.activeState" to pass in a new value ( such as _*fitnessfreak*_, _*couchpotato*_ or _*marathoner*_ ).
+* Step 1: Open the postman call "02. Update profile by thirdPartyID".
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img2.png)
+* Step 2: Go to the URL. Update the value for the query parameter "profile.activeState" to pass in a new value,*fitnessfreak*.  Do this by changing the text after "profile.activeState=" to _fitnessfreak_.
 
-* Step 3: Fetch the profile using profile fetch, and you should see the new value as well.
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_updateactivitystate.PNG)
+
+* Step 3: Now go back to the first call in the collection, "01.View profile by thirdPartyID".  Hit send again and you should see the response now reflect the _fitnessfreak _activity state.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img3.png)
 
