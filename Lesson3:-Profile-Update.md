@@ -1,17 +1,21 @@
 ## Objective
 
-In this lesson you will learn how to use various ways to update profiles within Target. 
-The Target profiles can be updated using mbox requests, profile update APIs, Bulk profile update APIs, or via the Marketing Cloud Customer Attributes capability.
+In the previous lesson, we were able to update the active state for a give Profile ID using the SmartFridge Display. 
+In this lesson you will learn how to update Profile ID information via API.
 
 You will use each of the API-based methods to update profiles.
 
-## Exercise 1: View the profiles using the fetch API
+## Exercise 1: View the profiles using our Profile Fetch API (listed as "View profile by thirdPartyID" in the Postman collection)
 
-* Step 3: Select the 1st API for "View Profile by thirdPartyId" and change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge webpage for the Profile Visitor ID (example: **labuserid01-visitor1**) and click "Send"
+In this exercise, you will use the API to pass a Profile ID (labuserXX-visitor1) to Target. You will receive a response containing the activity state associated with that Profile ID.  
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img6.png)
+In our last lesson we set the activity state for labuserXX-visitor1 to "marathoner" using the SmartFridge Display.  
 
-The response should show you the profile that was created by the server call from the SmartFridge page.
+* Step 1: Select the 1st API for "View Profile by thirdPartyId" and change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge Display for the Profile ID (example: **labuserid01-visitor1**). Click "Send".
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_updatelabuserid.PNG)
+
+The response should reflect the activity state that you set for the user in the SmartFridge Display, "marathoner". 
 
 
 For example, change the profileId from labUserId1-1 to be : **labuseridXX-visitor1**
