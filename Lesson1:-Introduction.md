@@ -34,13 +34,13 @@ Password: Adobe#2016
 
 Adobe Target is where you will create the experiences to deliver to your various devices.
 
-##Exercise 2: SmartFridge Wellness Application - first look.
+##Exercise 2: SmartFridge Display - first look.
 
-In this exercise, you will familiarize yourself with the SmartFridge Wellness application that we will be using throughout this lab. The SmartFridge application has already been instrumented with Target code for your convenience. 
+In this exercise, you will familiarize yourself with the SmartFridge Display that we will be using throughout this lab. The SmartFridge Display has already been instrumented with Target code for your convenience. 
 
-**Note: For this lab, we will be using a webpage to mimic the SmartFridge interface.**
+**Note: For this lab, we will be using a webpage to mimic the SmartFridge Display.**
 
-* Step 1: Visit the SmartFridge web page. [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
+* Step 1: Visit the SmartFridge Display. [http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html](http://adobe-marketing-cloud.github.io/target-iot-lab/wellness-kiosk/index.html)
 You will see an empty form as shown in the screenshot below. 
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
