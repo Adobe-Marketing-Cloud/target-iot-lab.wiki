@@ -56,8 +56,6 @@ Right below the OK button, you will see a text window that shows what is being s
 
 ##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
 
-**KR - update screenshots to use the Chrome plugin version of Postman**
-
 In Exercise 3, you will get familiar with PostMan and Target APIs.
 
 PostMan is a useful Chrome browser plugin that can be used to make REST api calls. We will be using this tool throughout this lab to test out various Target APIs.
