@@ -90,7 +90,7 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img20.png)
 
-* Step 12: Go back to the SmartFridge Display that you have already opened in your browser. Keep the same Lab ID and Profile ID and hit OK again.  You should now see the "Fridge_Default" offer that you attached to the "WellnessActiveStateUnknown" audience as part of the Experience Targeting Activity.  This is because that Profile ID has no active state assigned to it.  Congrats you set things up correctly
+* Step 12: Go back to the SmartFridge Display that you have already opened in your browser. Keep the same Lab ID and Profile ID and hit OK again.  You should now see the "Fridge_Default" offer that you attached to the "WellnessActiveStateUnknown" audience as part of the Experience Targeting Activity. Congrats you set things up correctly!
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img23.png)
 
