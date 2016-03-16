@@ -27,7 +27,7 @@ Next, let's update the profile for that Profile ID with a new activity state usi
 
 * Step 1: Open the postman call "02. Update profile by thirdPartyID".
 
-* Step 2: Go to the URL. Update the value for the query parameter "profile.activeState" to pass in a new value,*fitnessfreak*.  Do this by changing the text after "profile.activeState=" to _fitnessfreak_.
+* Step 2: Go to the URL. Update the value for the query parameter "profile.activeState" to pass in a new value, *fitnessfreak*.  Do this by changing the text after "profile.activeState=" to *fitnessfreak*.
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_updateactivitystate.PNG)
 
