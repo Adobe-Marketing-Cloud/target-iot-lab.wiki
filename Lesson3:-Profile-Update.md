@@ -31,17 +31,21 @@ Next, let's update the profile for that Profile ID with a new activity state usi
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_updateactivitystate.PNG)
 
-* Step 3: Now go back to the first call in the collection, "01.View profile by thirdPartyID".  Hit send again and you should see the response now reflect the _fitnessfreak _activity state.
+* Step 3: Now go back to the first call in the collection, "01.View profile by thirdPartyID".  Hit send again and you should see the response now reflect the _fitnessfreak _activity state within a couple of seconds.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img3.png)
 
-* Step 4: Clear cookies on browser, refresh the kiosk web page, and enter your user name, and user Id and you should see the new profile value coming into the page.
+* Step 4: Next, go back to the SmartFridge Display.  Hit "OK' again and you should see the image on left change.  This is because we just updated the activity state to fitness freak.
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson3_img4.png)
+If this doesn't work, clear cookies on browser, refresh the kiosk web page, and re-enter your user name and user Id.  Then hit send again.
+
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_fitnessfreakupdate.PNG)
 
 ## BONUS Exercise 3: Update the profile using Bulk Profile Update API
 
 **Note: this is an optional exercise: only work on this one once the others are complete in this lesson!**
+
+You can also update a group of profiles at once using the Target Bulk Profile Update API.
 
 * Step 1: Open Postman and go to the click on the call _"09. Profile Batch Update"_
 
