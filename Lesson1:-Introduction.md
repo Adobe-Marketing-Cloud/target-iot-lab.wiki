@@ -14,7 +14,7 @@ This information is ONLY used to login to the Marketing Cloud.  You will not nee
 Next, let's look at the info you will use throughout the lab.  This is also listed on the paper sheet that is at your station;
 
 * **Your Lab ID**.  This will be in the format : labuser01, labuser02, etc.  This ID identifies YOU as a participant in the lab.  It will be used to differentiate the Target activities that you create from the other participants.
-* **The Profile ID**.  This will be in the format: labuser01-profile1.  This ID will simulate what the experience would be like for a visitor (aka customer) to your experiences. You will be updating the profile information for this Visitor ID throughout the lab and seeing the changes.
+* **The Visitor ID**.  This will be in the format: labuser01-visitor1.  This ID will simulate what the experience would be like for a visitor (aka customer) to your experiences. You will be updating the profile information for this Visitor ID throughout the lab and seeing the changes.
 
 ##Exercise 1: Adobe Target – a quick intro
 
@@ -46,7 +46,7 @@ You will see an empty form as shown in the screenshot below.
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
 
 * Step 2: In the form on the right of the page, specify your Lab ID that you used to login to Target, like **labuserid01** in the field labeled "Enter Lab User Name".
-* For the "Enter Profile ID" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01_profile1**. 
+* For the "Visitor ID" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01_visitor1**. 
 
 * Click OK
 
