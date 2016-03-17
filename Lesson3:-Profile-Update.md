@@ -1,17 +1,17 @@
 ## Objective
 
-In the previous lesson, we were able to update the active state for a give Profile ID using the SmartFridge Display. 
-In this lesson you will learn how to update Profile ID information via API.
+In the previous lesson, we were able to update the active state for a give Visitor ID using the SmartFridge Display. 
+In this lesson you will learn how to update Visitor ID information via API.
 
 You will use each of the API-based methods to update profiles.
 
 ## Exercise 1: View the profiles using our Profile Fetch API 
 
-In this exercise, you will use the API to pass a Profile ID (labuserXX-visitor1) to Target. You will receive a response containing the activity state associated with that Profile ID.  
+In this exercise, you will use the API to pass a Visitor ID (labuserXX-visitor1) to Target. You will receive a response containing the activity state associated with that Visitor ID.  
 
 In our last lesson we set the activity state for labuserXX-visitor1 to "marathoner" using the SmartFridge Display.  
 
-* Step 1: Select the 1st API in the collection: "01. View Profile by thirdPartyId". Change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge Display for the Profile ID (example: **labuserid01-visitor1**). Click "Send".
+* Step 1: Select the 1st API in the collection: "01. View Profile by thirdPartyId". Change the value **labuseridXX-visitor1** in the API URL to the value you entered on the SmartFridge Display for the Visitor ID (example: **labuserid01-visitor1**). Click "Send".
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_updatelabuserid.PNG)
 
@@ -23,7 +23,7 @@ Note that there is a delay of several minutes between when you update the activi
 
 ## Exercise 2: Update the profile using Profile Update API
 
-Next, let's update the profile for that Profile ID with a new activity state using the API.
+Next, let's update the profile for that Visitor ID with a new activity state using the API.
 
 * Step 1: Open the postman call "02. Update profile by thirdPartyID".
 
