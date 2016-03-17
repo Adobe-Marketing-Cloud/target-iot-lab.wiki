@@ -48,7 +48,7 @@ The Fridge_Default was a HTML offer that was previously created. You can see the
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img8.png)
 
-Change the "Parameter" to "name". Select the evaluator to be "is (case senstive)". Type your unique labuser id as the value to be checked.
+Change the "Parameter" to "name". Select the evaluator to be "is (case senstive)". Type your unique labuserid as the value to be checked (e.g. labuserid01).
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img9.png)
 
@@ -90,12 +90,12 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img20.png)
 
-* Step 12: Go back to the SmartFridge Display that you have already opened in your browser. Keep the same Lab ID and Profile ID and hit OK again.  You should now see the "Fridge_Default" offer that you attached to the "WellnessActiveStateUnknown" audience as part of the Experience Targeting Activity. Congrats you set things up correctly!
+* Step 12: Go back to the SmartFridge Display that you have already opened in your browser. Keep the same Lab ID and Visitor ID and hit OK again.  You should now see the "Fridge_Default" offer that you attached to the "WellnessActiveStateUnknown" audience as part of the Experience Targeting Activity. Congrats you set things up correctly!
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img23.png)
 
 
-* Step 14: Now, let's assign an active state to this Profile ID.  In the SmartFridge Display, access the "Update Active State" menu to change the Active State to Couch Potato, then click OK.  You should now see the "Fridge_CouchPotato" offer that you associated with the "WellnessCouchPotato" Audience pop up.
+* Step 14: Now, let's assign an active state to this Visitor ID.  In the SmartFridge Display, access the "Update Active State" menu to change the Active State to Couch Potato, then click OK.  You should now see the "Fridge_CouchPotato" offer that you associated with the "WellnessCouchPotato" Audience pop up.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img24.png)
 
