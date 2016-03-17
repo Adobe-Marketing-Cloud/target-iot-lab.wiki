@@ -52,8 +52,6 @@ You will see an empty form as shown in the screenshot below.
 
 Right below the OK button, you will see a text window that shows what is being sent in the Target request. The Target request did not change the site since we have not yet setup the activity, but lets change that in the next lesson.
 
-KR - NEED TO CHANGE BELOW IMAGE.  NOTHING SHOULD HAPPEN (NO TEXT SHOULD SHOW) BC ACTIVITY IS NOT LIVE
-
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img3.png)
 
 ##Exercise 3: Chrome Browser Tools : Using PostMan plugin to see APIs in action
