@@ -72,9 +72,9 @@ Here is another look at the code:
 
 Now, let's go back to the light bulb and test it out.
 
-* Step 6: Enter the value for your lab user in the User Name field, and the corresponding thirdPartyId value in the Profile UserId field like below:
-User Name = labuser1
-Profile UserId = labUserId1-1
+* Step 6: Enter the value for your lab user in the User Name field, and the corresponding thirdPartyId value in the VisitorID field like below:
+User Name = labuser01
+Profile UserId = labUserId01-visitor1
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson4_img8a.png)
 
@@ -89,7 +89,7 @@ Profile UserId = labUserId1-1
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img7.png)
 
 
-Next, we will fix the Target activity to return a response for our new mbox !
+Next, we will fix the Target activity to return a response for our new mbox!
 
 ##Exercise 2: Updating the Wellness activity for the new mbox.
 
@@ -142,7 +142,7 @@ You should see that we get a response for "Green" lightbulb since this correspon
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img15.png)
 
-* Step 7: You can go and update the profile in the web kiosk application for the same labuser and Profile User id, and see that the changes come thru after a short delay
+* Step 7: You can go and update the profile in the web kiosk application for the same LabID and Visitor id, and see that the changes come thru after a short delay
 
 
 ##Conclusion
