@@ -46,7 +46,7 @@ You will see an empty form as shown in the screenshot below.
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson1_img2.png)
 
 * Step 2: In the form on the right of the page, specify your Lab ID that you used to login to Target, like **labuserid01** in the field labeled "Enter Lab User Name".
-* For the "Visitor ID" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01_visitor1**. 
+* For the "Visitor ID" field, enter an ID to identify you as a visitor to the page. Use your labuser combined with a visitor ID. For example, enter **labuserid01-visitor1**. 
 
 * Click OK
 
