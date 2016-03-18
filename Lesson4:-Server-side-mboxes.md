@@ -142,9 +142,9 @@ You should see that we get a response for "Green" lightbulb since this correspon
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img15.png)
 
-* Step 7: You can go and update the profile in the web kiosk application for the same LabID and Visitor id, and see that the changes come thru after a short delay
+* Step 7: You can go and update the profile in Postman for the same LabID and Visitor id, and see that the changes come thru after a short delay
 
 
 ##Conclusion
 
-In this lesson we learnt how to make a server side api call to deliver mbox requests for a connected experience.
+In this lesson we learned how to make a server side api call to deliver mbox requests for a connected experience.
