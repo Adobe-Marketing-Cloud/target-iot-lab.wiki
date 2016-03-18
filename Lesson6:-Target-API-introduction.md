@@ -7,7 +7,7 @@ In this lesson we will get a quick view into how Target APIs can be used for Fet
 * Open a new tab in the Chrome browse and go to the following url:
 [Adobe Target API Portal](https://www.adobe.io/products/target)
 
-![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson6_img1.png)
+![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/lesson6_target_adobeio_main.jpg)
 
 * Click on the API Key tab as shown below to view the api key already pre-created for Adobe Summit Lab 021
 
