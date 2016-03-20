@@ -100,25 +100,33 @@ Next, we will fix the Target activity to return a response for our new mbox!
 * Step 2: We will be editing the activity as follows:
 
 * WellnessActiveStateUnknown audience should be shown _LightBulb_Default_ offer
-* WellnessActiveStateCouchPotato should be shown _LightBulb_CouchPotato_ offer
-* WellnessActiveStateFitnessFreak should be shown _LightBulb_FitnessFreak_ offer
-* WellnessActiveStateMarathoner should be shown _LightBulb_Marathoner_ offer
+* WellnessCouchPotato should be shown _LightBulb_CouchPotato_ offer
+* WellnessFitnessFreak should be shown _LightBulb_FitnessFreak_ offer
+* WellnessMarathoner should be shown _LightBulb_Marathoner_ offer
 
-First click "Add Location" in the activity created in previous lesson, and choose _wellnessHomeAutomationServer_ mbox
+First click "Add Location" in the activity created in previous lesson, and choose _wellnessHomeAutomationServer_ mbox.
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9.png)
 
-Now for each experience, choose the right "LighBulb" offer - as follows.
+Next, click "Add Refinements" link below _wellnessHomeAutomationServer_ you just added and add targeting for the mbox parameter "name" equals your LabUserId as shown:
 
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img9a.png)
+
+Now for each experience, choose the right "LightBulb" offer - as follows.
+
+* WellnessActiveStateUnknown audience should be shown _LightBulb_Default_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img10.png)
 
+* WellnessCouchPotato should be shown _LightBulb_CouchPotato_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img11.png)
 
+* WellnessFitnessFreak should be shown _LightBulb_FitnessFreak_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12.png)
 
+* WellnessMarathoner should be shown _LightBulb_Marathoner_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img12a.png)
 
-* Step 3: Click Next after you have added the new offers for the wellnessHomeAutomationServer mbox , for each experience
+* Step 3: Click Next after you have added the LightBulb offers for the wellnessHomeAutomationServer location
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson4_img13.png)
 
