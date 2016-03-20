@@ -14,23 +14,27 @@ We will update the "LabUser1 - Wellness Activity" to also send a specific experi
 
 * Step 2: Edit the activity as follows:
 
-Add a new location for the mbox "wellnessMobile"
+Add a new location for "wellnessMobile"
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2.png)
+
+Next, click "Add Refinements" below the _wellnessMobile_ location you just added, and specify targeting condition for mbox parameter _"name"_ equals your LabUserID as shown
+
+![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img2a.png)
+
 
 Next, for each experience select the offer for the mobile experience as follows:
 
 * WellnessActiveStateUnknown audience should be shown _Mobile_Default_ offer
-* WellnessCouchPotato should be shown _Mobile_CouchPotato_ offer
-* WellnessFitnessFreak should be shown _Mobile_FitnessFreak_ offer
-* WellnessMarathoner should be shown _Mobile_Marathoner_ offer
-
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img3.png)
 
+* WellnessCouchPotato should be shown _Mobile_CouchPotato_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img4.png)
 
+* WellnessFitnessFreak should be shown _Mobile_FitnessFreak_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img5.png)
 
+* WellnessMarathoner should be shown _Mobile_Marathoner_ offer
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson5_img6.png)
 
 * Step 3: Click Next after you have added the new offers for the wellnessMobile mbox , for each experience
