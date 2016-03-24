@@ -41,48 +41,6 @@ If this doesn't work, clear cookies on browser, refresh the kiosk web page, and 
 
 ![](https://github.com/Adobe-Marketing-Cloud/target-iot-lab/blob/master/lab-images/Lesson3_fitnessfreakupdate.PNG)
 
-## BONUS Exercise 3: Update the profile using Bulk Profile Update API
-
-**Note: this is an optional exercise: only work on this one once the others are complete in this lesson!**
-
-You can also update a group of profiles at once using the Target Bulk Profile Update API.
-
-* Step 1: Open Postman and go to the click on the call _"09. Profile Batch Update"_
-
-
-* Step 2: Edit the request body for the call, and change the contents of each row for profileIds to match your lab user.
-
-````
-batch=thirdPartyId,name,activeState
-labuserid02-visitor1,Sid,couchpotato
-labuserid02-visitor2,Akhil,marathoner
-labuserid02-visitor3,Anshul,fitnessfreak
-labuserid02-visitor4,Sachin,marathoner
-labuserid02-visitor5,Jane,couchpotato
-labuserid02-visitor6,Kristen,fitnessfreak
-labuserid02-visitor7,Mark,couchpotato
-labuserid02-visitor8,Ram,fitnessfreak
-````
-
-* Step 3: Click "Send" to run the command. The response will look like this:
-
-````xml
-<response>
-    <success>true</success>
-    <batchStatus>http://mboxedge28.tt.omtrdc.net/m2/adobesummit021/v2/profile/batchStatus?batchId=adobesummit021-756279005&m2Node=56</batchStatus>
-    <message>Batch submitted for processing</message>
-</response>
-````
-
-* Step 4: Fetch the profiles using profile fetch, and you should see the new values
-
-## Exercise 4: Verify that profile targeting does work for the various profiles that you have updated using the API
-
-* Step 1: Go to the wellness kiosk page, clear the cookies.
-
-* Step 2: Login using different values of userid from the batch profile upload
-
-* Step 3: Validate that you are seeing a different experience
 
 ## Conclusion
 
