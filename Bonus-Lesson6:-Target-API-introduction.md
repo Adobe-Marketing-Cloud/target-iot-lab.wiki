@@ -1,7 +1,9 @@
 ##Objective
+_Bonus Chapter._
 
-In this lesson we will get a quick view into how Target APIs can be used for Fetching and Creating Audiences
-
+In this lesson we will get a quick view into how Target APIs can be used for Fetching and Creating Audiences.
+_Note that you will need specific access credentials to use this Lab, please reach out to Nipun Nair (ninair@adobe.com) or Mark Tuyay (mtuyay@adobe.com) for details._
+ 
 ##Exercise 1: Adobe Target API Portal
 
 * Open a new tab in the Chrome browse and go to the following url:
