@@ -76,7 +76,7 @@ Click Next, Your final setup should look like this
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
-* Step 9: Make sure you name your activity as "XX - LabuseridXX Wellness Activity" before you save it !
+* Step 9: Make sure you name your activity as "XX - labuseridXX wellness activity" before you save it !
 
 ![](http://adobe-marketing-cloud.github.io/target-iot-lab/lab-images/lesson2_img17.png)
 
